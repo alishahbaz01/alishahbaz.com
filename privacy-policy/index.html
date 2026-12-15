@@ -94,6 +94,34 @@
         .article-prose th, .article-prose td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid #E2E8F0; }
         .article-prose th { background: #F8FAFC; font-weight: 700; color: #0F172A; }
         @media (max-width: 640px) { .article-prose h2 { font-size: 1.3rem; } .article-prose h3 { font-size: 1.1rem; } }
+        #mobile-menu {
+            display: grid;
+            grid-template-rows: 0fr;
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+            transform: translateY(-6px);
+            transition: grid-template-rows 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                        opacity 0.22s ease,
+                        transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+                        visibility 0.28s;
+        }
+        #mobile-menu.is-open {
+            grid-template-rows: 1fr;
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+            transform: translateY(0);
+        }
+        .mobile-menu-inner {
+            overflow: hidden;
+        }
+        @media (min-width: 1024px) {
+            #mobile-menu { display: none !important; }
+        }
+        details.faq-item summary::-webkit-details-marker { display: none; }
+        details.faq-item summary::marker { display: none; content: ''; }
+        details.faq-item[open] .faq-chevron { transform: rotate(180deg); color: #F04E33; }
     </style>
 </head>
 <body class="relative selection:bg-accent selection:text-paper">
@@ -145,8 +173,10 @@
             </div>
         </div>
 
-        <div id="mobile-menu" class="hidden lg:hidden border-t border-line bg-paper/95 backdrop-blur-md px-6 py-4 space-y-1.5 text-sm font-medium max-h-[calc(100vh-5rem)] overflow-y-auto">
-            <a href="../index.html#clients" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Clients</a>
+        <div id="mobile-menu" class="border-t border-line bg-paper/95 backdrop-blur-md">
+            <div class="mobile-menu-inner">
+                <div class="px-6 py-4 space-y-1.5 text-sm font-medium max-h-[calc(100vh-5rem)] overflow-y-auto">
+                <a href="../index.html#clients" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Clients</a>
             <a href="../index.html#services" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Services</a>
             <a href="../index.html#websites" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Websites</a>
             <a href="../index.html#ad-results" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Ad Results</a>
@@ -160,6 +190,8 @@
                     <span>Book Strategy Call</span>
                     <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
                 </a>
+            </div>
+                </div>
             </div>
         </div>
     </header>
@@ -237,8 +269,8 @@
             const header = document.getElementById('site-header');
             const btn = document.getElementById('mobile-menu-btn');
             if (!menu) return;
-            const willOpen = menu.classList.contains('hidden');
-            menu.classList.toggle('hidden', !willOpen);
+            const willOpen = !menu.classList.contains('is-open');
+            menu.classList.toggle('is-open', willOpen);
             if (header) header.classList.toggle('menu-open', willOpen);
             if (btn) btn.setAttribute('aria-expanded', willOpen ? 'true' : 'false');
             if (typeof lucide !== 'undefined') lucide.createIcons();
@@ -246,7 +278,7 @@
         document.addEventListener('keydown', (e) => {
             if (e.key === 'Escape') {
                 const menu = document.getElementById('mobile-menu');
-                if (menu && !menu.classList.contains('hidden')) toggleMobileMenu();
+                if (menu && menu.classList.contains('is-open')) toggleMobileMenu();
             }
         });
         (function() {
