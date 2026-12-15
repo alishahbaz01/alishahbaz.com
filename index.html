@@ -4,18 +4,6 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="color-scheme" content="light">
-    <script>
-        // Apply saved theme immediately (default: light / white mode)
-        (function() {
-            try {
-                const isDark = localStorage.getItem('site-theme') === 'dark';
-                document.documentElement.classList.toggle('dark', isDark);
-                document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
-                const meta = document.querySelector('meta[name="color-scheme"]');
-                if (meta) meta.setAttribute('content', isDark ? 'dark' : 'light');
-            } catch (e) {}
-        })();
-    </script>
     <title>Mirza Ali Shahbaz | Senior Performance Marketer, PPC & SEO Growth Consultant</title>
     <meta name="description" content="Mirza Ali Shahbaz is a Senior Performance Marketer, Paid Ads (Google & Meta) Specialist, and Conversion Growth Partner helping brands scale profitably in the UAE and globally.">
     <link rel="canonical" href="https://alishahbaz.com/">
@@ -575,8 +563,8 @@
                 </div>
             </a>
 
-            <!-- Navigation Links (Desktop: Section Callouts + About) -->
-            <nav class="hidden lg:flex items-center gap-5 xl:gap-6 text-sm font-medium text-ink-soft" aria-label="Primary navigation">
+            <!-- Navigation Links (Desktop: Section Callouts) -->
+            <nav class="hidden lg:flex items-center gap-6 xl:gap-7 text-sm font-medium text-ink-soft" aria-label="Primary navigation">
                 <a href="#clients" class="nav-item-anim text-ink-soft font-medium">Clients</a>
                 <a href="#services" class="nav-item-anim text-ink-soft font-medium">Services</a>
                 <a href="#websites" class="nav-item-anim text-ink-soft font-medium">Websites</a>
@@ -584,18 +572,10 @@
                 <a href="#testimonials" class="nav-item-anim text-ink-soft font-medium">Testimonials</a>
                 <a href="#process" class="nav-item-anim text-ink-soft font-medium">Process</a>
                 <a href="#faq" class="nav-item-anim text-ink-soft font-medium">FAQ</a>
-                <a href="about.html" class="nav-item-anim text-ink-soft font-medium">About</a>
             </nav>
 
-            <!-- Header Actions: Theme Toggle + CTA -->
+            <!-- Header Actions: CTA + Mobile Menu -->
             <div class="flex items-center gap-3">
-                <!-- Light / Dark Mode Toggle -->
-                <button type="button" onclick="toggleSiteTheme()" id="theme-toggle-btn" aria-label="Toggle dark mode" title="Switch to Dark Mode" class="inline-flex items-center justify-center w-9 h-9 rounded-[10px] bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/50 transition shadow-sm">
-                    <i data-lucide="moon" id="theme-icon-moon" class="w-4 h-4"></i>
-                    <i data-lucide="sun" id="theme-icon-sun" class="w-4 h-4 hidden"></i>
-                </button>
-
-
                 <!-- Call-to-Action Button -->
                 <a href="#schedule" class="btn-accent hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-[12px] text-xs font-semibold">
                     <span>Book Strategy Call</span>
@@ -603,7 +583,7 @@
                 </a>
 
                 <!-- Mobile Menu Button -->
-                <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl border border-line text-slate-700 dark:text-ink hover:bg-slate-100 dark:hover:bg-panel transition" aria-label="Toggle Navigation">
+                <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl border border-line text-slate-700 hover:bg-slate-100 transition" aria-label="Toggle Navigation">
                     <i data-lucide="menu" class="w-4 h-4"></i>
                 </button>
             </div>
@@ -612,15 +592,14 @@
 
         <!-- Mobile Dropdown Navigation -->
         <div id="mobile-menu" class="hidden lg:hidden border-t border-line bg-paper/95 backdrop-blur-md px-6 py-4 space-y-1.5 text-sm font-medium max-h-[calc(100vh-5rem)] overflow-y-auto">
-            <a href="#clients" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Clients</a>
-            <a href="#services" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Services</a>
-            <a href="#websites" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Websites</a>
-            <a href="#ad-results" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Ad Results</a>
-            <a href="#testimonials" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Testimonials</a>
-            <a href="#process" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">How It Works</a>
-            <a href="#trust" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Tools &amp; Certifications</a>
-            <a href="#faq" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">FAQ</a>
-            <a href="about.html" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">About</a>
+            <a href="#clients" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Clients</a>
+            <a href="#services" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Services</a>
+            <a href="#websites" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Websites</a>
+            <a href="#ad-results" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Ad Results</a>
+            <a href="#testimonials" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Testimonials</a>
+            <a href="#process" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">How It Works</a>
+            <a href="#trust" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">Tools &amp; Certifications</a>
+            <a href="#faq" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 hover:text-accent transition font-semibold">FAQ</a>
             <a href="#schedule" onclick="toggleMobileMenu()" class="btn-accent block text-center py-2.5 rounded-[12px] text-xs font-semibold mt-3">Book Strategy Call</a>
         </div>
     </header>
@@ -641,7 +620,7 @@
                                 <p class="hero-stagger-1 text-xs font-semibold uppercase tracking-[0.16em] text-muted mb-3.5">
                                     01 &middot; SEO &amp; Google Ads
                                 </p>
-                                <h1 class="hero-stagger-2 text-4xl sm:text-5xl lg:text-[3.25rem] font-bold leading-[1.08] tracking-tight mb-5 text-ink">
+                                <h1 class="hero-stagger-2 text-[2.15rem] sm:text-5xl lg:text-[3.25rem] font-bold leading-[1.08] tracking-tight mb-5 text-ink">
                                     SEO &amp; Google Ads<br>that bring in<br>qualified enquiries.
                                 </h1>
                                 <p class="hero-stagger-3 text-base sm:text-lg leading-relaxed text-muted max-w-lg mb-7">
@@ -1837,32 +1816,32 @@
             </div>
 
             <!-- Integrated Google Calendar Card -->
-            <div class="theme-card overflow-hidden shadow-card dark:shadow-night-glow border-slate-300 dark:border-white/10">
+            <div class="theme-card overflow-hidden border-line">
                 <div class="grid grid-cols-1 lg:grid-cols-12">
-                    
+
                     <!-- Calendar Left Sidebar: Host Info & Direct Access -->
-                    <div class="lg:col-span-4 p-8 bg-surface text-ink flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-line">
+                    <div class="lg:col-span-4 p-6 sm:p-8 bg-surface text-ink flex flex-col justify-between border-b lg:border-b-0 lg:border-r border-line">
                         <div>
                             <div class="flex items-center gap-3.5 mb-6">
-                                <img src="ali-shahbaz.jpg" alt="Mirza Ali Shahbaz" class="w-12 h-12 rounded-full object-cover border-2 border-blue-500 shadow-md">
+                                <img src="ali-shahbaz.jpg" alt="Mirza Ali Shahbaz" width="48" height="48" class="w-12 h-12 rounded-full object-cover border-2 border-accent/40 shadow-sm">
                                 <div>
                                     <h4 class="font-heading font-bold text-base text-ink">Mirza Ali Shahbaz</h4>
-                                    <span class="text-xs text-blue-400 font-medium">Full-Stack Marketer</span>
+                                    <span class="text-xs text-accent font-semibold">Full-Stack Marketer</span>
                                 </div>
                             </div>
 
-                            <h3 class="font-heading text-xl font-bold mb-3">30 Min Performance Audit</h3>
-                            <p class="text-xs text-muted leading-relaxed mb-6">
+                            <h3 class="font-heading text-xl font-bold text-ink mb-3">30 Min Performance Audit</h3>
+                            <p class="text-xs sm:text-sm text-muted leading-relaxed mb-6">
                                 We'll review your search terms, check where your landing page is losing conversions, and map out the next 30 days.
                             </p>
 
-                            <div class="space-y-3.5 text-xs text-slate-300">
+                            <div class="space-y-3.5 text-xs font-medium text-ink-soft">
                                 <div class="flex items-center gap-2.5">
-                                    <i data-lucide="video" class="w-4 h-4 text-blue-400 shrink-0"></i>
+                                    <i data-lucide="video" class="w-4 h-4 text-accent shrink-0"></i>
                                     <span>Google Meet Video Conference</span>
                                 </div>
                                 <div class="flex items-center gap-2.5">
-                                    <i data-lucide="clock" class="w-4 h-4 text-blue-400 shrink-0"></i>
+                                    <i data-lucide="clock" class="w-4 h-4 text-accent shrink-0"></i>
                                     <span>30 Minutes Duration</span>
                                 </div>
                                 <div class="flex items-center gap-2.5">
@@ -1870,26 +1849,25 @@
                                     <span>Direct 1-on-1 with Mirza Ali Shahbaz</span>
                                 </div>
                                 <div class="flex items-center gap-2.5">
-                                    <i data-lucide="mail" class="w-4 h-4 text-indigo-400 shrink-0"></i>
+                                    <i data-lucide="mail" class="w-4 h-4 text-accent shrink-0"></i>
                                     <span>Instant Google Calendar Invite to your inbox</span>
                                 </div>
                             </div>
                         </div>
 
-                        <div class="mt-8 pt-6 border-t border-slate-800">
-                            <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0IpEXYEEZLNorVOxHyXZW2_WNnJ4MJsakR1PzkQQVP6dbb7kMFJswXWk9dMt6b5VMbMcCUCGvR?gv=true" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-semibold text-blue-400 hover:text-blue-300 transition">
+                        <div class="mt-8 pt-6 border-t border-line">
+                            <a href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0IpEXYEEZLNorVOxHyXZW2_WNnJ4MJsakR1PzkQQVP6dbb7kMFJswXWk9dMt6b5VMbMcCUCGvR?gv=true" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-semibold text-accent hover:text-accent-bright transition">
                                 <span>Open booking page in new tab</span>
                                 <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
                             </a>
-                            <p class="text-[11px] text-slate-400 mt-2">🔒 100% confidential. No spam or aggressive pitching.</p>
                         </div>
                     </div>
 
                     <!-- Calendar Right: Official Google Calendar Appointment Scheduling Widget -->
-                    <div class="lg:col-span-8 p-4 sm:p-6 bg-white dark:bg-white rounded-r-xl">
+                    <div class="lg:col-span-8 p-4 sm:p-6 bg-white rounded-b-[18px] lg:rounded-r-[18px] lg:rounded-bl-none">
                         <div class="calendar-iframe-wrapper">
                             <!-- Google Calendar Appointment Scheduling begin -->
-                            <iframe src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0IpEXYEEZLNorVOxHyXZW2_WNnJ4MJsakR1PzkQQVP6dbb7kMFJswXWk9dMt6b5VMbMcCUCGvR?gv=true" style="border: 0" width="100%" height="650" frameborder="0"></iframe>
+                            <iframe title="Schedule a 30-minute audit call" src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0IpEXYEEZLNorVOxHyXZW2_WNnJ4MJsakR1PzkQQVP6dbb7kMFJswXWk9dMt6b5VMbMcCUCGvR?gv=true" style="border: 0" width="100%" height="650" frameborder="0"></iframe>
                             <!-- end Google Calendar Appointment Scheduling -->
                         </div>
                     </div>
@@ -1901,58 +1879,69 @@
     </section>
 
     <!-- Footer -->
-    <footer class="py-14 bg-white dark:bg-paper border-t border-slate-200 dark:border-line text-xs text-slate-500 dark:text-slate-400">
+    <footer class="py-12 lg:py-14 bg-paper border-t border-line text-xs text-muted">
         <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 mb-12">
-                
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-8 lg:gap-10 pb-10 border-b border-line">
+
                 <div class="md:col-span-5">
-                    <div class="flex items-center gap-3 mb-4">
-                        <img src="ali-shahbaz.jpg" alt="Mirza Ali Shahbaz" width="36" height="36" class="w-9 h-9 rounded-[10px] object-cover border border-slate-200 dark:border-white/10 shadow-sm">
-                        <span class="font-heading font-bold text-slate-900 dark:text-white text-base">Mirza Ali Shahbaz</span>
+                    <div class="flex items-center gap-3 mb-3.5">
+                        <img src="ali-shahbaz.jpg" alt="Mirza Ali Shahbaz" width="36" height="36" class="w-9 h-9 rounded-[10px] object-cover border border-line shadow-sm">
+                        <div>
+                            <span class="block font-heading font-bold text-ink text-base leading-tight">Mirza Ali Shahbaz</span>
+                            <span class="block text-[10px] uppercase tracking-wider text-muted font-semibold">Full-Stack Marketer</span>
+                        </div>
                     </div>
-                    <p class="text-slate-500 dark:text-slate-400 text-xs leading-relaxed max-w-sm mb-4">
+                    <p class="text-muted text-xs leading-relaxed max-w-sm">
                         Google Ads, technical SEO, and conversion-focused websites built for businesses in the UAE and abroad.
                     </p>
-                    <div class="flex items-center gap-4 text-slate-600 dark:text-slate-400">
-                        <a href="mailto:hello@alishahbaz.com" class="hover:text-blue-600 dark:hover:text-indigo-400 flex items-center gap-1.5 transition">
-                            <i data-lucide="mail" class="w-4 h-4"></i> hello@alishahbaz.com
-                        </a>
-                        <a href="https://www.linkedin.com/in/mirzaalishahbaz/" target="_blank" rel="noopener noreferrer" class="hover:text-blue-600 dark:hover:text-indigo-400 flex items-center gap-1.5 transition">
-                            <i data-lucide="linkedin" class="w-4 h-4"></i> LinkedIn Profile
-                        </a>
-                    </div>
-                </div>
-
-                <div class="md:col-span-3">
-                    <h5 class="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px] mb-3">Navigation</h5>
-                    <ul class="space-y-2 text-xs">
-                        <li><a href="#clients" class="hover:text-slate-900 dark:hover:text-white transition">Clients</a></li>
-                        <li><a href="#services" class="hover:text-slate-900 dark:hover:text-white transition">Services</a></li>
-                        <li><a href="#websites" class="hover:text-slate-900 dark:hover:text-white transition">Selected Websites</a></li>
-                        <li><a href="#ad-results" class="hover:text-slate-900 dark:hover:text-white transition">Advertising Results</a></li>
-                        <li><a href="#testimonials" class="hover:text-slate-900 dark:hover:text-white transition">Testimonials</a></li>
-                        <li><a href="#process" class="hover:text-slate-900 dark:hover:text-white transition">How It Works</a></li>
-                        <li><a href="#trust" class="hover:text-slate-900 dark:hover:text-white transition">Tools &amp; Certifications</a></li>
-                        <li><a href="#faq" class="hover:text-slate-900 dark:hover:text-white transition">FAQ</a></li>
-                        <li><a href="about.html" class="hover:text-slate-900 dark:hover:text-white transition font-medium">About</a></li>
-                    </ul>
                 </div>
 
                 <div class="md:col-span-4">
-                    <h5 class="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px] mb-3">Office & Contact</h5>
-                    <p class="text-xs text-slate-500 dark:text-slate-400 mb-2">Available for domestic & international remote engagements.</p>
-                    <p class="text-xs font-semibold text-slate-800 dark:text-slate-200 mb-3">Direct Inquiries: <a href="mailto:hello@alishahbaz.com" class="text-accent hover:underline">hello@alishahbaz.com</a></p>
-                    <p class="text-[11px] font-mono text-muted">Official Portfolio: alishahbaz.com</p>
+                    <h5 class="font-bold text-ink uppercase tracking-wider text-[11px] mb-3.5">Sections</h5>
+                    <ul class="grid grid-cols-2 gap-x-6 gap-y-2 text-xs font-medium text-ink-soft">
+                        <li><a href="#clients" class="hover:text-accent transition">Clients</a></li>
+                        <li><a href="#services" class="hover:text-accent transition">Services</a></li>
+                        <li><a href="#websites" class="hover:text-accent transition">Selected Websites</a></li>
+                        <li><a href="#ad-results" class="hover:text-accent transition">Ad Results</a></li>
+                        <li><a href="#testimonials" class="hover:text-accent transition">Testimonials</a></li>
+                        <li><a href="#process" class="hover:text-accent transition">How It Works</a></li>
+                        <li><a href="#trust" class="hover:text-accent transition">Tools &amp; Credentials</a></li>
+                        <li><a href="#faq" class="hover:text-accent transition">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-3">
+                    <h5 class="font-bold text-ink uppercase tracking-wider text-[11px] mb-3.5">Contact</h5>
+                    <ul class="space-y-2.5 text-xs font-medium text-ink-soft">
+                        <li>
+                            <a href="mailto:hello@alishahbaz.com" class="hover:text-accent inline-flex items-center gap-2 transition">
+                                <i data-lucide="mail" class="w-3.5 h-3.5 text-accent shrink-0"></i>
+                                <span>hello@alishahbaz.com</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/mirzaalishahbaz/" target="_blank" rel="noopener noreferrer" class="hover:text-accent inline-flex items-center gap-2 transition">
+                                <i data-lucide="linkedin" class="w-3.5 h-3.5 text-accent shrink-0"></i>
+                                <span>LinkedIn Profile</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#schedule" class="hover:text-accent inline-flex items-center gap-2 transition">
+                                <i data-lucide="calendar" class="w-3.5 h-3.5 text-accent shrink-0"></i>
+                                <span>Book a 30-min audit call</span>
+                            </a>
+                        </li>
+                    </ul>
                 </div>
 
             </div>
 
-            <div class="pt-8 border-t border-slate-100 dark:border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-400">
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] text-muted">
                 <div>
                     &copy; <span id="year"></span> Mirza Ali Shahbaz. All rights reserved.
                 </div>
                 <div>
-                    Senior Performance Marketer &amp; Growth Consultant &bull; UAE &amp; Global
+                    alishahbaz.com
                 </div>
             </div>
         </div>
@@ -2046,37 +2035,7 @@
     </script>
 
     <script>
-        // =====================================================================
-        // Site-Wide Light (White Default) / Dark Mode Toggle
-        // =====================================================================
-        function syncThemeToggleUI() {
-            const isDark = document.documentElement.classList.contains('dark');
-            document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
-            const meta = document.querySelector('meta[name="color-scheme"]');
-            if (meta) meta.setAttribute('content', isDark ? 'dark' : 'light');
-            const moon = document.getElementById('theme-icon-moon');
-            const sun = document.getElementById('theme-icon-sun');
-            const btn = document.getElementById('theme-toggle-btn');
-            if (moon && sun) {
-                moon.classList.toggle('hidden', isDark);
-                sun.classList.toggle('hidden', !isDark);
-            }
-            if (btn) {
-                btn.title = isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode';
-                btn.setAttribute('aria-label', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
-            }
-        }
-
-        function toggleSiteTheme() {
-            const isDark = document.documentElement.classList.toggle('dark');
-            try {
-                localStorage.setItem('site-theme', isDark ? 'dark' : 'light');
-            } catch (e) {}
-            syncThemeToggleUI();
-        }
-
         document.addEventListener('DOMContentLoaded', () => {
-            syncThemeToggleUI();
             if (typeof lucide !== 'undefined') lucide.createIcons();
         });
     </script>
