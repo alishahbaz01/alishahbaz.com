@@ -143,6 +143,13 @@
         details.faq-item summary::-webkit-details-marker { display: none; }
         details.faq-item summary::marker { display: none; content: ''; }
         details.faq-item[open] .faq-chevron { transform: rotate(180deg); color: #F04E33; }
+        .article-prose details { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 1rem 1.25rem; margin-bottom: 0.75rem; }
+        .article-prose summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; width: 100%; cursor: pointer; list-style: none; font-weight: 700; color: #0F172A; }
+        .article-prose summary::-webkit-details-marker { display: none; }
+        .article-prose summary::marker { display: none; content: ''; }
+        .article-prose details[open] .faq-chevron { transform: rotate(180deg); color: #F04E33; }
+        .article-prose details > :not(summary) { margin-top: 0.75rem; }
+        .article-prose svg { width: 1rem; height: 1rem; flex-shrink: 0; }
     </style>
 </head>
 <body class="relative selection:bg-accent selection:text-paper">
@@ -267,8 +274,7 @@
 				<summary tabindex="0" >
 					<span class='e-n-accordion-item-title-header'><div> Why is my Google Ads account getting clicks but no conversions? </div></span>
 							<span class='e-n-accordion-item-title-icon'>
-			<span class='e-opened' ><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
-			<span class='e-closed'><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+			<i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-muted shrink-0 transition-transform duration-200"></i>
 		</span>
 
 						</summary>
@@ -283,8 +289,7 @@
 				<summary tabindex="-1" >
 					<span class='e-n-accordion-item-title-header'><div> How do I check if Google Ads conversion tracking is working? </div></span>
 							<span class='e-n-accordion-item-title-icon'>
-			<span class='e-opened' ><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
-			<span class='e-closed'><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+			<i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-muted shrink-0 transition-transform duration-200"></i>
 		</span>
 
 						</summary>
@@ -299,8 +304,7 @@
 				<summary tabindex="-1" >
 					<span class='e-n-accordion-item-title-header'><div> Why don’t Google Ads and GA4 conversion numbers match? </div></span>
 							<span class='e-n-accordion-item-title-icon'>
-			<span class='e-opened' ><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
-			<span class='e-closed'><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+			<i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-muted shrink-0 transition-transform duration-200"></i>
 		</span>
 
 						</summary>
@@ -315,8 +319,7 @@
 				<summary tabindex="-1" >
 					<span class='e-n-accordion-item-title-header'><div> What is conversion deduplication in Google Ads? </div></span>
 							<span class='e-n-accordion-item-title-icon'>
-			<span class='e-opened' ><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
-			<span class='e-closed'><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+			<i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-muted shrink-0 transition-transform duration-200"></i>
 		</span>
 
 						</summary>
@@ -333,8 +336,7 @@
 				<summary tabindex="-1" >
 					<span class='e-n-accordion-item-title-header'><div> Should I fix tracking before increasing my Google Ads budget? </div></span>
 							<span class='e-n-accordion-item-title-icon'>
-			<span class='e-opened' ><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
-			<span class='e-closed'><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+			<i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-muted shrink-0 transition-transform duration-200"></i>
 		</span>
 
 						</summary>
@@ -351,8 +353,7 @@
 				<summary tabindex="-1" >
 					<span class='e-n-accordion-item-title-header'><div> How long after fixing tracking will results improve? </div></span>
 							<span class='e-n-accordion-item-title-icon'>
-			<span class='e-opened' ><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h384c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
-			<span class='e-closed'><svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg"><path d="M416 208H272V64c0-17.67-14.33-32-32-32h-32c-17.67 0-32 14.33-32 32v144H32c-17.67 0-32 14.33-32 32v32c0 17.67 14.33 32 32 32h144v144c0 17.67 14.33 32 32 32h32c17.67 0 32-14.33 32-32V304h144c17.67 0 32-14.33 32-32v-32c0-17.67-14.33-32-32-32z"></path></svg></span>
+			<i data-lucide="chevron-down" class="faq-chevron w-4 h-4 text-muted shrink-0 transition-transform duration-200"></i>
 		</span>
 
 						</summary>
