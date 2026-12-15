@@ -1,0 +1,2222 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light">
+    <script>
+        // Apply saved theme immediately (default: light / white mode)
+        (function() {
+            try {
+                const isDark = localStorage.getItem('site-theme') === 'dark';
+                document.documentElement.classList.toggle('dark', isDark);
+                document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+                const meta = document.querySelector('meta[name="color-scheme"]');
+                if (meta) meta.setAttribute('content', isDark ? 'dark' : 'light');
+            } catch (e) {}
+        })();
+    </script>
+    <title>About Mirza Ali Shahbaz | Senior Performance Marketer, PPC & SEO Specialist</title>
+    <meta name="description" content="Learn about Mirza Ali Shahbaz, a senior performance marketer, PPC specialist, and SEO growth partner helping founders, e-commerce brands, and B2B leaders scale profitably.">
+    <link rel="canonical" href="https://alishahbaz.com/about.html">
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://alishahbaz.com/about.html">
+    <meta property="og:title" content="About Mirza Ali Shahbaz | Senior Performance Marketer & PPC Specialist">
+    <meta property="og:description" content="7+ years managing ad spend and organic growth for e-commerce, B2B, and high-ticket service brands. Direct senior specialist access with zero agency fluff.">
+    <meta property="og:image" content="https://alishahbaz.com/ali-shahbaz.jpg">
+    <!-- Twitter Meta -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="About Mirza Ali Shahbaz | Growth Consultant">
+    <meta name="twitter:description" content="Senior performance marketer, paid ads specialist, and conversion web architect.">
+    <meta name="twitter:image" content="https://alishahbaz.com/ali-shahbaz.jpg">
+    <!-- Structured JSON-LD Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "mainEntity": {
+        "@type": "Person",
+        "name": "Mirza Ali Shahbaz",
+        "jobTitle": "Senior Performance Marketer, PPC & SEO Architect",
+        "image": "https://alishahbaz.com/ali-shahbaz.jpg",
+        "url": "https://alishahbaz.com/about.html",
+        "email": "hello@alishahbaz.com",
+        "description": "Senior performance marketing and paid acquisition consultant helping brands scale profitably with Google Ads, Meta Ads, and Technical SEO.",
+        "sameAs": ["https://www.linkedin.com/in/mirzaalishahbaz/"]
+      }
+    }
+    </script>
+    
+    <!-- Google Fonts: Google Sans (Site-Wide) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                                                paper: 'rgb(var(--color-paper) / <alpha-value>)',
+                        surface: 'rgb(var(--color-surface) / <alpha-value>)',
+                        panel: 'rgb(var(--color-panel) / <alpha-value>)',
+                        'panel-strong': 'rgb(var(--color-panel-strong) / <alpha-value>)',
+                        ink: 'rgb(var(--color-ink) / <alpha-value>)',
+                        'ink-soft': 'rgb(var(--color-ink-soft) / <alpha-value>)',
+                        muted: 'rgb(var(--color-muted) / <alpha-value>)',
+                        line: 'rgb(var(--color-line) / <alpha-value>)',
+                        'line-strong': 'rgb(var(--color-line-strong) / <alpha-value>)',
+                        accent: {
+                            DEFAULT: 'rgb(var(--color-accent) / <alpha-value>)',
+                            bright: 'rgb(var(--color-accent-bright) / <alpha-value>)',
+                            soft: 'var(--color-accent-soft)',
+                            glow: 'var(--color-accent-glow)',
+                            line: 'rgb(var(--color-accent-line) / <alpha-value>)',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Google Sans', 'sans-serif'],
+                        heading: ['Google Sans', 'sans-serif'],
+                        mono: ['Google Sans', 'sans-serif'],
+                        serif: ['Google Sans', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'lift': '0 2px 6px rgba(0,0,0,0.45), 0 20px 55px rgba(0,0,0,0.5)',
+                        'glow-accent': '0 0 0 1px rgba(52,211,153,0.45), 0 14px 44px -14px rgba(52,211,153,0.6)',
+                        'glow-subtle': '0 10px 30px -5px rgba(0, 0, 0, 0.5)',
+                    }
+                }
+            }
+        }
+    </script>
+        <style>
+        html, body, button, input, select, textarea, code, pre, kbd, samp {
+            font-family: 'Google Sans', sans-serif;
+        }
+        :root {
+            --color-paper: 255 255 255;
+            --color-surface: 248 250 252;
+            --color-panel: 241 245 249;
+            --color-panel-strong: 226 232 240;
+            --color-ink: 15 23 42;
+            --color-ink-soft: 51 65 85;
+            --color-muted: 100 116 139;
+            --color-line: 226 232 240;
+            --color-line-strong: 203 213 225;
+            --color-accent: 240 78 51;
+            --color-accent-bright: 217 61 36;
+            --color-accent-soft: rgba(240, 78, 51, 0.10);
+            --color-accent-glow: rgba(240, 78, 51, 0.22);
+            --color-accent-line: 254 205 196;
+        }
+        html.dark {
+            --color-paper: 0 0 0;
+            --color-surface: 10 10 12;
+            --color-panel: 18 18 21;
+            --color-panel-strong: 26 26 30;
+            --color-ink: 244 244 246;
+            --color-ink-soft: 200 200 206;
+            --color-muted: 142 142 150;
+            --color-line: 34 34 38;
+            --color-line-strong: 52 52 58;
+            --color-accent: 240 78 51;
+            --color-accent-bright: 255 107 82;
+            --color-accent-soft: rgba(240, 78, 51, 0.16);
+            --color-accent-glow: rgba(240, 78, 51, 0.28);
+            --color-accent-line: 148 45 28;
+        }
+
+        body {
+            font-family: 'Google Sans', sans-serif;
+            background-color: #FFFFFF;
+            color: #0F172A;
+            overflow-x: hidden;
+transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        html.dark body {
+            background-color: #000000;
+            color: #F4F4F6;
+        }
+
+        /* Adaptive Bento Theme Cards */
+        .theme-card {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 18px;
+            box-shadow: 0 4px 20px -4px rgba(15, 23, 42, 0.06);
+            transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .theme-card:hover {
+            border-color: rgba(240, 78, 51, 0.45);
+            box-shadow: 0 12px 30px -10px rgba(15, 23, 42, 0.10);
+        }
+        html.dark .theme-card {
+            background: #0D0D0F;
+            border: 1px solid #222226;
+            box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.85);
+        }
+        html.dark .theme-card:hover {
+            border-color: rgba(240, 78, 51, 0.55);
+            box-shadow: 0 16px 36px -10px rgba(0, 0, 0, 0.95);
+        }
+
+        /* Signature Accent Button */
+        .btn-accent {
+            background-color: #F04E33;
+            color: #FFFFFF;
+            font-weight: 600;
+            transition: all 0.25s ease;
+            box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08), 0 4px 12px rgba(240, 78, 51, 0.20);
+        }
+        .btn-accent:hover {
+            background-color: #D93D24;
+            box-shadow: 0 2px 4px rgba(15, 23, 42, 0.10), 0 8px 18px rgba(240, 78, 51, 0.28);
+            transform: translateY(-1px);
+        }
+        html.dark .btn-accent {
+            background-color: #F04E33;
+            color: #FFFFFF;
+            box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 4px 12px rgba(240, 78, 51, 0.22);
+        }
+        html.dark .btn-accent:hover {
+            background-color: #FF6B52;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3), 0 8px 18px rgba(240, 78, 51, 0.30);
+        }
+
+        /* Secondary Ghost Button */
+        .btn-secondary {
+            background-color: #F8FAFC;
+            color: #0F172A;
+            border: 1px solid #CBD5E1;
+            transition: all 0.25s ease;
+        }
+        .btn-secondary:hover {
+            background-color: #F1F5F9;
+            border-color: #94A3B8;
+            transform: translateY(-1px);
+        }
+        html.dark .btn-secondary {
+            background-color: #141417;
+            color: #F4F4F6;
+            border: 1px solid #2A2A30;
+        }
+        html.dark .btn-secondary:hover {
+            background-color: #1C1C21;
+            border-color: #3F3F46;
+        }
+        html.dark .btn-secondary {
+            background-color: #141417;
+            color: #F4F4F6;
+            border: 1px solid #2A2A30;
+        }
+        html.dark .btn-secondary:hover {
+            background-color: #1C1C21;
+            border-color: #3F3F46;
+        }
+
+        /* Radar aura */
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.8; }
+            50% { transform: scale(1.06); opacity: 0.4; }
+            100% { transform: scale(0.95); opacity: 0.8; }
+        }
+        .portrait-radar-aura {
+            animation: pulse-ring 4s ease-in-out infinite;
+        }
+
+        /* Dropdown Nav Menu Transitions */
+        .dropdown-menu {
+            transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(8px);
+        }
+        .group:hover .dropdown-menu {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+        /* Menu Item Hover Animation */
+        .nav-item-anim {
+            position: relative;
+            transition: color 0.22s ease;
+        }
+        .nav-item-anim::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -6px;
+            width: 0;
+            height: 2px;
+            background-color: rgb(var(--color-accent));
+            border-radius: 2px;
+            transition: width 0.26s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .nav-item-anim:hover::after,
+        .group:hover .nav-item-anim::after,
+        .nav-item-anim.is-active::after {
+            width: 100%;
+        }
+        .nav-item-anim:hover {
+            color: rgb(var(--color-ink));
+        }
+        .nav-item-anim .nav-chevron {
+            transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), color 0.22s ease;
+        }
+        .group:hover .nav-item-anim .nav-chevron {
+            transform: rotate(180deg);
+            color: rgb(var(--color-accent));
+        }
+
+        /* Sticky Header Scroll Animation (Transparent Top -> Floating Curved Glass Pill) */
+        #site-header {
+            padding: 0;
+            background-color: transparent;
+            transition: padding 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        #site-header.is-scrolled {
+            padding: 12px 16px 0;
+        }
+        #site-header-inner {
+            height: 5rem;
+            border-radius: 0px;
+            border: 1px solid transparent;
+            background-color: transparent;
+            backdrop-filter: none;
+            -webkit-backdrop-filter: none;
+            box-shadow: none;
+            transition: height 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                        border-radius 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                        background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                        border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                        box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+                        padding 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        #site-header.is-scrolled #site-header-inner {
+            height: 4rem !important;
+            border-radius: 18px;
+            background-color: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(18px) saturate(160%);
+            -webkit-backdrop-filter: blur(18px) saturate(160%);
+            border-color: #E2E8F0;
+            box-shadow: 0 12px 36px -12px rgba(15, 23, 42, 0.14);
+        }
+        html.dark #site-header.is-scrolled #site-header-inner {
+            background-color: rgba(10, 10, 12, 0.88);
+            border-color: #26262B;
+            box-shadow: 0 14px 40px -12px rgba(0, 0, 0, 0.85);
+        }
+        #site-header.menu-open #site-header-inner {
+            background-color: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+        }
+        html.dark #site-header.menu-open #site-header-inner {
+            background-color: rgba(10, 10, 12, 0.96);
+        }
+    </style>
+</head>
+<body class="relative selection:bg-accent selection:text-paper">
+
+<div id="industries-backdrop" onclick="closeIndustriesMegaMenu()" class="fixed inset-0 bg-transparent backdrop-blur-sm z-40 hidden transition-opacity opacity-0"></div>
+    <!-- Navigation Header (Frosted Obsidian Inspo) -->
+    <header id="site-header" class="fixed top-0 left-0 w-full z-50">
+        <div id="site-header-inner" class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            
+            <!-- Brand / Logo -->
+            <a href="index.html" class="flex items-center gap-3.5 group">
+                <div class="relative">
+                    <img src="ali-shahbaz.jpg" alt="Mirza Ali Shahbaz" width="40" height="40" class="w-10 h-10 rounded-[12px] object-cover border border-line shadow-sm group-hover:scale-105 transition">
+                </div>
+                <div>
+                    <span class="font-heading font-bold text-ink text-base tracking-tight group-hover:text-accent transition">Mirza Ali Shahbaz</span>
+                    <span class="block font-mono text-[10px] text-muted uppercase tracking-wider">Full-Stack Marketer</span>
+                </div>
+            </a>
+
+            <!-- Final 5-Item Menu Navigation -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-ink-soft">
+                
+                <!-- 1. About (Active Page) -->
+                <a href="about.html" class="text-accent font-bold transition flex items-center gap-1.5">
+                    <span>About</span>
+                </a>
+
+                                <!-- 2. Resources (Hover Dropdown) -->
+                <div class="relative group py-2">
+                    <button type="button" class="nav-item-anim flex items-center gap-1.5 text-ink-soft font-medium focus:outline-none" aria-haspopup="true">
+                        <span>Resources</span>
+                        <i data-lucide="chevron-down" class="nav-chevron w-3.5 h-3.5 text-muted"></i>
+                    </button>
+                    <!-- Compact Dropdown Flyout Panel -->
+                    <div class="dropdown-menu absolute -left-6 top-full w-64 p-2 rounded-[18px] bg-surface border border-line-strong shadow-2xl z-50">
+                        <div class="space-y-1">
+                            <a href="blogs.html" class="flex items-center gap-3 p-2.5 rounded-[12px] hover:bg-slate-50 dark:hover:bg-panel transition group/item">
+                                <div class="w-8 h-8 rounded-[10px] bg-accent/10 dark:bg-accent/15 text-accent flex items-center justify-center shrink-0 border border-accent/25 dark:border-accent/30 transition">
+                                    <i data-lucide="book-open" class="w-4 h-4"></i>
+                                </div>
+                                <div class="min-w-0 flex-1">
+                                    <span class="block text-xs font-bold text-ink group-hover/item:text-accent transition">Blogs</span>
+                                    <span class="block text-[11px] text-muted truncate">SEO &amp; Google Ads field notes</span>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Services -->
+                <a href="index.html#services" class="nav-item-anim text-ink-soft font-medium">Services</a>
+
+                <!-- 4. Industries (Mega Menu) -->
+                <div class="relative py-2 group/ind" id="industries-nav-wrapper">
+                    <button type="button" id="industries-nav-btn" onclick="toggleIndustriesMegaMenu(event)" class="relative inline-flex items-center gap-1.5 text-sm font-medium transition-colors hover:text-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-accent text-ink-soft">
+                        <span>Industries</span>
+                        <i data-lucide="chevron-down" id="industries-chevron" class="w-3.5 h-3.5 transition-transform duration-200"></i>
+                        <span id="industries-indicator" class="absolute -bottom-1.5 left-0 h-[2px] bg-accent transition-all duration-300 w-0"></span>
+                    </button>
+                </div>
+
+                <!-- 5. Pricing -->
+                <a href="index.html#pricing" class="nav-item-anim text-ink-soft font-medium">Pricing</a>
+
+            </nav>
+
+            <!-- Header Actions: Theme Toggle + CTA -->
+            <div class="flex items-center gap-3.5">
+                <!-- Light / Dark Mode Toggle -->
+                <button type="button" onclick="toggleSiteTheme()" id="theme-toggle-btn" aria-label="Toggle dark mode" title="Switch to Dark Mode" class="inline-flex items-center justify-center w-9 h-9 rounded-[10px] bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/50 transition shadow-sm">
+                    <i data-lucide="moon" id="theme-icon-moon" class="w-4 h-4"></i>
+                    <i data-lucide="sun" id="theme-icon-sun" class="w-4 h-4 hidden"></i>
+                </button>
+
+
+                <!-- Call-to-Action Button (Electric Mint) -->
+                <a href="index.html#schedule" class="btn-accent hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-[12px] text-xs font-semibold">
+                    <span>Schedule Free Call</span>
+                    <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl border border-line text-slate-700 dark:text-ink hover:bg-slate-100 dark:hover:bg-surface transition" aria-label="Toggle Navigation">
+                    <i data-lucide="menu" class="w-4 h-4"></i>
+                </button>
+            </div>
+
+        </div>
+
+            <!-- Industries Mega Menu Modal Container -->
+    <div id="industries-mega-menu" class="hidden fixed left-1/2 -translate-x-1/2 top-20 w-[96vw] max-w-6xl z-50 transition-all duration-200 ease-out opacity-0 -translate-y-2 pointer-events-none">
+        <div class="max-h-[calc(100vh-6rem)] overflow-y-auto rounded-[18px] border border-line-strong bg-paper shadow-lift">
+            <div class="grid grid-cols-12 min-h-[460px]">
+                <!-- Category Sidebar -->
+                <div class="col-span-12 md:col-span-4 lg:col-span-3 border-r border-line bg-surface/90 p-3 overflow-y-auto space-y-1">
+                    <button type="button" onmouseenter="switchIndustryTab('healthcare-seo-consultant-dubai')" onclick="switchIndustryTab('healthcare-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat bg-panel-strong text-ink font-semibold border-l-2 border-accent" data-cat="healthcare-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="heart-pulse" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Healthcare</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-100"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('logistics-seo-consultant-dubai')" onclick="switchIndustryTab('logistics-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="logistics-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="truck" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Logistics</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('real-estate-seo-consultant-dubai')" onclick="switchIndustryTab('real-estate-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="real-estate-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="building-2" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Real Estate</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('finance-seo-consultant-dubai')" onclick="switchIndustryTab('finance-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="finance-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="landmark" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Finance &amp; Fintech</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('education-seo-consultant-dubai')" onclick="switchIndustryTab('education-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="education-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="graduation-cap" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Education</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('ecommerce-seo-consultant-dubai')" onclick="switchIndustryTab('ecommerce-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="ecommerce-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="shopping-bag" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Ecommerce</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('law-firm-seo-consultant-dubai')" onclick="switchIndustryTab('law-firm-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="law-firm-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="layers" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Legal</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('b2b-seo-consultant-dubai')" onclick="switchIndustryTab('b2b-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="b2b-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="layers" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">B2B &amp; Tech</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('home-services-seo-consultant-dubai')" onclick="switchIndustryTab('home-services-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="home-services-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="wrench" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Home Services</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('lifestyle-seo-consultant-dubai')" onclick="switchIndustryTab('lifestyle-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="lifestyle-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="sparkles" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Lifestyle</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                    <button type="button" onmouseenter="switchIndustryTab('government-seo-consultant-dubai')" onclick="switchIndustryTab('government-seo-consultant-dubai')" class="industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent" data-cat="government-seo-consultant-dubai">
+                        <span class="inline-flex items-center gap-2.5 min-w-0">
+                            <i data-lucide="layers" class="w-4 h-4 text-accent shrink-0"></i>
+                            <span class="truncate">Government &amp; Nonprofit</span>
+                        </span>
+                        <i data-lucide="chevron-right" class="cat-chevron w-3.5 h-3.5 text-muted transition-opacity opacity-0 group-hover/cat:opacity-60"></i>
+                    </button>
+                </div>
+                <!-- Industry Panels (Sub-Niches + Spotlight) -->
+                <div class="col-span-12 md:col-span-8 lg:col-span-9 flex flex-col justify-between overflow-hidden">
+                    <div class="relative flex-1 overflow-y-auto max-h-[480px]">
+                        <!-- Panel for Healthcare -->
+                        <div id="panel-healthcare-seo-consultant-dubai" class="industry-panel grid grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>HEALTHCARE SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="plus-circle" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Clinic</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Outpatient and specialty clinics winning local bookings, with one strong Business Profile and page set for every branch.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="building" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Hospital</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Service-line architecture, doctor profiles and insurance-network pages for hospitals, including patients travelling to Dubai for care.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="plus-circle" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Pharmacy</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Product and category SEO for pharmacies, combining online ordering with local stock and delivery searches.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="dumbbell" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Gym &amp; Fitness</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Location, class and membership searches for gyms and fitness studios, where trial offers and reviews decide the visit.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="flower-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Yoga Studio</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Class, style and teacher searches for yoga and wellness studios competing on community, schedule and neighbourhood.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="smile" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Dental</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Treatment and branch visibility for dental practices, from emergency searches to implants and aligners.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="smile" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Orthodontist</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Long-decision content for parents and adults comparing braces, clear aligners and specialists.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="droplet" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Dermatology</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Doctor-reviewed condition and treatment pages for medical dermatology and aesthetic skin clinics.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="sparkles" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Plastic Surgery</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Careful procedure pages and strong surgeon profiles for local and visiting patients.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="activity" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Chiropractic</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Back pain, neck pain and posture searches nearby, with honest guidance on sessions and suitability.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="activity" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Physiotherapy</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Injury, recovery and home visit pages, with clear insurance and referral answers.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="plus-circle" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Addiction &amp; Rehab</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Private, clinician-reviewed information for licensed addiction and mental health providers.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="plus-circle" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Pharma &amp; Life Sciences</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Corporate, partner and therapy area content for pharma and device firms, inside regulatory review.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Healthcare SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">Clinics, hospitals, pharmacies and fitness studios competing for patients and members who book from Google Maps and WhatsApp.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Healthcare Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for Logistics -->
+                        <div id="panel-logistics-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>LOGISTICS SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="package" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Courier</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Same-day and last-mile delivery searches for courier companies serving shoppers and e-commerce sellers across the UAE.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="archive" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Warehousing</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">3PL, fulfilment and specialised storage searches by free zone, temperature and capacity, where contracts start with a site visit.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="git-commit" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Supply Chain</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Enterprise B2B SEO for supply chain consultancies and technology providers selling to procurement and operations leaders.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="ship" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Import &amp; Export</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Route, product and customs-clearance searches for trading companies and freight forwarders moving goods through Dubai.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Logistics SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">Couriers, 3PL warehouses, freight and trading companies selling to procurement teams across Jebel Ali, Dubai South and the GCC.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Logistics Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for Real Estate -->
+                        <div id="panel-real-estate-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>REAL ESTATE SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="home" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Real Estate Agency</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Brokerage SEO built on community guides, agent profiles and valuation pages, so sellers and buyers come to you before a portal listing.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="layout-grid" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Property Portal</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Programmatic listing and area pages at scale, with faceted navigation and crawl budget kept under control as inventory changes daily.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="hard-hat" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Real Estate Developer</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Off-plan project and launch pages for developers selling to UAE residents and overseas investors, within DLD advertising rules.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="hammer" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Construction Company</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">B2B SEO for contractors and fit-out companies, where project portfolios, approvals and sector expertise win tender shortlists.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="pen-tool" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Architecture Firm</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Portfolio and expertise SEO for architecture and interior design studios pitching to developers, hotels and private clients.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Real Estate SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">Brokerages, portals, off-plan developers, contractors and architects in a market where portals own the first page.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Real Estate Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for Finance &amp; Fintech -->
+                        <div id="panel-finance-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>FINANCE &AMP; FINTECH SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="credit-card" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Payment Gateway</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Merchant and developer SEO for payment gateways and processors, from integration docs to pricing and settlement questions.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="landmark" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Banking</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Retail and SME banking product pages for accounts, cards and finance, built bilingual to meet CBUAE advertising standards.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="coins" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Lending Platform</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Loan comparison, eligibility and calculator content for lending platforms, where rates and fees must be stated accurately.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Insurance</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Health, motor and home insurance SEO for insurers and brokers, planned around renewals, mandatory cover and comparison searches.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Investment Platform</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Education-led SEO for investment and wealth platforms, where risk disclosures sit alongside every product claim.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Stock Trading</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Brokerage SEO for trading apps and brokers, built on licence transparency, fee comparisons and market education.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Cryptocurrency</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Compliance-first SEO for exchanges and Web3 platforms under VARA, DFSA and FSRA marketing rules.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Tax Consultancy</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Corporate tax and VAT registration and filing searches for tax advisers, timed to FTA deadlines.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Accounting Firm</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Bookkeeping, audit and outsourced CFO searches for accounting firms serving mainland and free-zone companies.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Financial Advisor</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Compliance-checked planning content and verifiable adviser profiles for wealth firms and independent advisers.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Finance &amp; Fintech SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">Regulated brands, from banks and insurers to crypto platforms and tax advisers, where every claim needs to survive compliance review.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Finance &amp; Fintech Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for Education -->
+                        <div id="panel-education-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>EDUCATION SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="graduation-cap" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">School</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Admissions SEO for private schools: curriculum and fee pages, inspection-rating questions and the parent searches that start a year before enrolment.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="graduation-cap" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">University</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Programme-page SEO for universities and branch campuses recruiting from Dubai, the GCC and overseas, within federal accreditation rules.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="graduation-cap" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">College</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Diploma, vocational and foundation programmes, where applicants weigh cost, duration and job outcomes above rankings.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Online Course Platform</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Catalogue SEO for course platforms selling across the GCC and beyond, where every course page competes with global marketplaces.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Coaching Institute</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Local search for test-prep and tutoring centres, from IELTS to GMAT, won in the map pack, in reviews and on WhatsApp.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Education SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">Schools, universities, colleges and training providers filling intakes from parents and students who shortlist on search.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Education Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for Ecommerce -->
+                        <div id="panel-ecommerce-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>ECOMMERCE SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="shirt" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Fashion Store</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Collection, size and occasion pages for fashion stores competing with Namshi, noon and Amazon.ae, planned around sale seasons and modest-fashion demand.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="gem" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Jewellery</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Gold, diamond and bridal jewellery SEO, where buyers check the daily gold rate, karat and making charges before they visit or message.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Furniture Store</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Room, style and material category pages for furniture and home stores, with delivery areas and assembly questions answered before checkout.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Electronics Store</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Model-level product SEO for electronics retailers facing marketplace price comparisons, warranty questions and launch-day demand spikes.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Pet Store</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Local and online SEO for pet shops, where food subscriptions, prescription diets and same-day delivery drive repeat orders.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="laptop" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">B2B Wholesale</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Catalogue and quote-request SEO for UAE wholesalers and distributors selling to trade buyers across the GCC and Africa.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Shopify</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Duplicate URLs, app weight, collections and Arabic markets fixed for Shopify stores selling across the UAE and GCC.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Magento &amp; WooCommerce</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Faceted navigation, migrations and large catalogues on Magento, WooCommerce and BigCommerce stores.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Amazon</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Listings that rank and convert on Amazon.ae and Amazon.sa in English and Arabic, with less reliance on ads.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Ecommerce SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">UAE online stores, from fashion and jewellery to B2B wholesale, fighting Amazon.ae and Noon for product and category searches.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Ecommerce Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for Legal -->
+                        <div id="panel-law-firm-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>LEGAL SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Criminal Defence</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Private, careful visibility for criminal lawyers when someone faces a travel ban, police case or court date and needs counsel quickly.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Legal SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">Advocacy and legal consultancy firms in Dubai and the DIFC, where people choose counsel carefully and promotion rules are strict.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Legal Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for B2B &amp; Tech -->
+                        <div id="panel-b2b-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>B2B &AMP; TECH SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Enterprise</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Large, multi-country sites where crawl problems, governance and internal teams decide what actually ships.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Small Business</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Practical local SEO for small firms with limited budgets, starting with what pays back soonest.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Franchise &amp; Multi-Location</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Central rules with local proof for franchises and multi-location groups across the UAE and GCC.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Manufacturing</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Specifications, sectors and capabilities for manufacturers and industrial suppliers selling through long RFQ cycles.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">IT &amp; MSP</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Managed IT and cyber security providers reaching office managers and finance leads, rather than other engineers.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Recruitment</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Job schema and salary data for candidates, and separate routes for the employers who pay the fees.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">WordPress &amp; Website Builders</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">WordPress, Wix, Squarespace and Webflow sites cleaned up, sped up and set up properly for search.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Media &amp; Publishers</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">News and media sites balancing Google Discover, evergreen hubs and clear editorial trust signals.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">B2B &amp; Tech SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">Enterprises, manufacturers, IT providers, franchises, recruiters, publishers and small firms with long sales cycles or complex sites.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore B2B &amp; Tech Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for Home Services -->
+                        <div id="panel-home-services-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>HOME SERVICES SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Roofing &amp; Waterproofing</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Roof and terrace waterproofing, where project proof by area and readiness for rainy months win the survey.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="fan" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">HVAC &amp; AC Repair</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">AC repair, duct cleaning and annual maintenance, with rankings built well before the summer rush starts.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="wrench" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Plumbing</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Leaks, blockages and water heaters, with clear call-out fees and response times for each community you serve.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Moving Company</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Local and international moves, with honest price guides and building access answers that lead sites avoid.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="sparkle" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Cleaning Company</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Deep cleaning, move-out and sofa cleaning, where you compete with booking apps through trust and repeat plans.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Garage Door</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Garage door and gate repairs for villa communities, won on fast local response and clear coverage.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Pest Control</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Bed bugs, cockroaches and termites, with approvals and safety advice that reassure worried families.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Locksmith</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Emergency lockouts and lock changes, where speed, trust and an honest price decide the call.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Restoration</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Water damage and flood restoration, prepared in advance for sudden surges in demand after storms.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Home Services SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">AC, plumbing, moving, cleaning and repair firms that win the job when a resident searches on a phone and calls the first good result.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Home Services Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for Lifestyle -->
+                        <div id="panel-lifestyle-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>LIFESTYLE SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="plane" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Travel &amp; Tourism</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Tour operators, DMCs and travel agencies taking direct bookings back from resellers, by source market and season.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="building" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Hotels &amp; Hospitality</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Hotels, resorts and holiday homes growing direct revenue with room, area and staycation searches.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Restaurant</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Restaurants and cafes winning local searches, with readable menus and permanent seasonal pages.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="party-popper" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Wedding &amp; Events</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Planners, venues and event companies reaching couples and corporate clients, through real events and guides.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Photography</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Photographers making portfolios readable to search engines, and winning shoots by type and location.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Automotive &amp; Dealerships</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Car dealers, garages and service centres competing with classifieds on stock, advice and local trust.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Lifestyle SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">Hotels, restaurants, travel operators, wedding and event brands, photographers and car dealers selling experiences people compare first.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Lifestyle Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Panel for Government &amp; Nonprofit -->
+                        <div id="panel-government-seo-consultant-dubai" class="industry-panel hidden grid-cols-1 lg:grid-cols-12 gap-6 p-6 xl:p-7 transition-opacity duration-200">
+                            <div class="lg:col-span-8 min-w-0">
+                                <p class="font-mono text-[11px] font-bold uppercase tracking-widest text-accent mb-3.5 flex items-center gap-2">
+                                    <span>GOVERNMENT &AMP; NONPROFIT SECTORS &amp; NICHES</span>
+                                </p>
+                                <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                                    <li class="min-w-0">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="group/niche flex items-start gap-3 p-2.5 rounded-xl transition hover:bg-surface border border-transparent hover:border-line">
+                                            <div class="w-7 h-7 rounded-lg bg-surface border border-line flex items-center justify-center shrink-0 group-hover/niche:border-accent/40 group-hover/niche:text-accent transition mt-0.5">
+                                                <i data-lucide="check-circle-2" class="w-3.5 h-3.5 text-ink-soft group-hover/niche:text-accent transition"></i>
+                                            </div>
+                                            <div class="min-w-0">
+                                                <span class="block text-xs font-semibold text-ink group-hover/niche:text-accent transition leading-tight">Nonprofit &amp; Charity</span>
+                                                <span class="mt-1 block text-[11px] text-muted line-clamp-2 leading-relaxed">Licensed charities and nonprofits reaching donors and volunteers, with permit details and permanent campaign pages.</span>
+                                            </div>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="lg:col-span-4 hidden lg:flex flex-col justify-between">
+                                <div class="theme-card p-5 border border-line bg-panel flex flex-col justify-between h-full rounded-[18px]">
+                                    <div>
+                                        <span class="font-mono text-[10px] font-bold uppercase tracking-wider text-accent">Industry Overview</span>
+                                        <h4 class="font-heading font-extrabold text-base text-ink mt-2 mb-2 leading-snug">Government &amp; Nonprofit SEO in Dubai</h4>
+                                        <p class="text-xs text-muted leading-relaxed">Public entities and licensed charities that need people to find the right service, permit or campaign on the first search.</p>
+                                    </div>
+                                    <div class="pt-4 mt-4 border-t border-line">
+                                        <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 text-xs font-mono font-bold text-accent hover:text-accent-bright transition group">
+                                            <span>Explore Government &amp; Nonprofit Playbook</span>
+                                            <i data-lucide="arrow-right" class="w-3.5 h-3.5 group-hover:translate-x-1 transition"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Mega Menu Footer Strip -->
+            <div class="flex flex-wrap items-center justify-between gap-4 border-t border-line bg-surface/95 px-6 py-3.5 text-xs">
+                <a href="index.html#industries" onclick="closeIndustriesMegaMenu()" class="inline-flex items-center gap-1.5 font-mono font-semibold text-ink-soft hover:text-accent transition">
+                    <span>Browse all industries</span>
+                    <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </a>
+                <div class="flex items-center gap-3">
+                    <span class="text-muted text-[11px] hidden sm:inline">Don't see your industry? Let's talk.</span>
+                    <a href="index.html#schedule" onclick="closeIndustriesMegaMenu()" class="btn-accent px-4 py-2 rounded-[10px] text-xs font-semibold">Book a call</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+        <!-- Mobile Dropdown Navigation (Interactive Accordions & High Responsiveness) -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-line bg-paper/95 backdrop-blur-md px-6 py-4 space-y-2 text-sm font-medium max-h-[calc(100vh-5rem)] overflow-y-auto">
+            <a href="about.html" class="nav-item-anim text-ink-soft font-medium is-active text-ink font-semibold">About</a>
+            <!-- Resources Accordion -->
+            <div class="border-y border-line/60 py-1.5">
+                <button type="button" onclick="toggleMobileAccordion('mobile-resources')" class="flex items-center justify-between w-full py-2 text-slate-700 dark:text-ink hover:text-accent font-semibold text-sm">
+                    <span class="flex items-center gap-2">
+                        <i data-lucide="folder-kanban" class="w-4 h-4 text-accent"></i>
+                        <span>Resources</span>
+                    </span>
+                    <i data-lucide="chevron-down" id="mobile-resources-icon" class="w-4 h-4 transition-transform text-muted"></i>
+                </button>
+                <div id="mobile-resources" class="hidden pl-4 pr-1 py-2 space-y-2 text-xs">
+                    <a href="blogs.html" onclick="toggleMobileMenu()" class="flex items-center gap-2 text-ink-soft hover:text-accent font-medium py-1">
+                        <i data-lucide="book-open" class="w-3.5 h-3.5 text-accent"></i>
+                        <span>Blogs (SEO &amp; Google Ads)</span>
+                    </a>
+                </div>
+            </div>
+            <!-- Industries Accordion -->
+            <div class="border-y border-line/60 py-1.5">
+                <button type="button" onclick="toggleMobileAccordion('mobile-industries')" class="flex items-center justify-between w-full py-2 text-slate-700 dark:text-ink hover:text-accent font-semibold text-sm">
+                    <span class="flex items-center gap-2">
+                        <i data-lucide="layers" class="w-4 h-4 text-accent"></i>
+                        <span>Industries</span>
+                    </span>
+                    <i data-lucide="chevron-down" id="mobile-industries-icon" class="w-4 h-4 transition-transform text-muted"></i>
+                </button>
+                <div id="mobile-industries" class="hidden py-2 grid grid-cols-2 gap-1.5 text-xs">
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Healthcare</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Logistics</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Real Estate</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Finance &amp; Fintech</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Education</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Ecommerce</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Legal</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">B2B &amp; Tech</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Home Services</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Lifestyle</span>
+                    </a>
+                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
+                        <span class="truncate">Government &amp; Nonprofit</span>
+                    </a>
+                </div>
+            </div>
+            <a href="index.html#pricing" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Pricing</a>
+            <a href="index.html#schedule" onclick="toggleMobileMenu()" class="btn-accent block text-center py-2.5 rounded-[12px] text-xs font-semibold mt-3">Book 30-Min Strategy Call</a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="pt-32 pb-24 px-6 relative z-10">
+        <div class="max-w-7xl mx-auto">
+
+            <!-- Hero Section: Authority Consultant Bio -->
+            <section class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-12 lg:mb-14">
+                
+                <div class="lg:col-span-7">
+                    <!-- Status pill -->
+
+                    <h1 class="font-heading text-4xl sm:text-6xl font-extrabold text-ink leading-[1.12] mb-6 tracking-tight">
+                        Senior execution. <br>
+                        <span class="text-accent">Clear numbers</span> &amp; accountable ad spend.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-ink-soft leading-relaxed mb-6">
+                        I’m <strong class="text-ink font-semibold">Mirza Ali Shahbaz</strong>, a performance marketer, paid ads specialist, and technical SEO consultant. I work directly with founders and growth teams to turn Google Ads, Meta Ads, and organic search into profitable revenue.
+                    </p>
+
+                    <p class="text-sm sm:text-base text-muted leading-relaxed mb-8">
+                        Every campaign structure, landing page, and tracking setup is built and managed by me personally.
+                    </p>
+
+                    <div class="flex flex-wrap items-center gap-4">
+                        <a href="index.html#schedule" class="btn-accent px-7 py-3.5 rounded-[12px] text-sm font-semibold inline-flex items-center gap-2">
+                            <span>Book 1-on-1 Strategy Call</span>
+                            <i data-lucide="calendar" class="w-4 h-4"></i>
+                        </a>
+                        <a href="seo-tracker.html" class="btn-secondary px-7 py-3.5 rounded-[12px] text-sm font-semibold inline-flex items-center gap-2">
+                            <i data-lucide="activity" class="w-4 h-4 text-accent"></i>
+                            <span>View SEO Updates Tracker</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Portrait & Verified Authority Card -->
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="relative w-full max-w-sm">
+                        <!-- Radar Pulse Ring -->
+                        <div class="absolute -inset-4 rounded-[18px] bg-accent/20 blur-xl opacity-60 portrait-radar-aura"></div>
+                        
+                        <div class="relative theme-card p-5 overflow-hidden rounded-[18px] bg-surface border border-line shadow-lift">
+                            <div class="relative overflow-hidden rounded-[18px] mb-4">
+                                <img src="ali-shahbaz.jpg" alt="Mirza Ali Shahbaz Portrait" width="600" height="320" class="w-full h-80 object-cover rounded-[16px]">
+                                
+                                <!-- Floating Pill Top Left -->
+                                
+                                <!-- Floating Pill Bottom Right -->
+                            </div>
+                            
+                            <div class="p-2">
+                                <div class="flex items-center justify-between mb-1">
+                                    <h3 class="font-heading font-extrabold text-lg text-ink">Mirza Ali Shahbaz</h3>
+                                    <span class="inline-flex items-center gap-1 text-[10px] font-mono font-bold text-accent bg-accent/10 px-2 py-0.5 rounded-[6px] border border-accent/20">
+                                        <i data-lucide="check-circle" class="w-3 h-3 text-accent"></i> Verified Specialist
+                                    </span>
+                                </div>
+                                <p class="text-xs text-muted mb-4 font-mono">Senior Performance Marketer, PPC &amp; SEO Architect</p>
+                                
+                                <div class="pt-3 border-t border-line grid grid-cols-2 gap-2 text-center text-xs">
+                                    <div class="p-2.5 rounded-xl bg-panel border border-line">
+                                        <span class="block font-mono font-extrabold text-base text-accent">7+ Years</span>
+                                        <span class="text-[10px] text-muted">Industry Experience</span>
+                                    </div>
+                                    <div class="p-2.5 rounded-xl bg-panel border border-line">
+                                        <span class="block font-mono font-extrabold text-base text-accent">AED 10M+</span>
+                                        <span class="text-[10px] text-muted">Ad Spend Managed</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Milestones Strip (Bento Numbers) -->
+            <section class="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-12 lg:mb-14">
+                <div class="theme-card p-6 text-center">
+                    <span class="font-mono text-3xl sm:text-4xl font-extrabold text-accent block mb-1">AED 60K+</span>
+                    <span class="text-xs font-semibold text-slate-800 dark:text-ink block">Documented E-Com Orders</span>
+                    <span class="text-[10px] text-muted">Shopify &amp; Meta Ads proof</span>
+                </div>
+                <div class="theme-card p-6 text-center">
+                    <span class="font-mono text-3xl sm:text-4xl font-extrabold text-accent block mb-1">19.4K+</span>
+                    <span class="text-xs font-semibold text-slate-800 dark:text-ink block">PPC Qualified Clicks</span>
+                    <span class="text-[10px] text-muted">564 high-intent conversions</span>
+                </div>
+                <div class="theme-card p-6 text-center">
+                    <span class="font-mono text-3xl sm:text-4xl font-extrabold text-accent block mb-1">100+</span>
+                    <span class="text-xs font-semibold text-slate-800 dark:text-ink block">Elementor &amp; WP Sites</span>
+                    <span class="text-[10px] text-muted">High-converting landing pages</span>
+                </div>
+                <div class="theme-card p-6 text-center">
+                    <span class="font-mono text-3xl sm:text-4xl font-extrabold text-accent block mb-1">8 Badges</span>
+                    <span class="text-xs font-semibold text-slate-800 dark:text-ink block">Certified Credentials</span>
+                    <span class="text-[10px] text-muted">Google Ads &amp; HubSpot Inbound</span>
+                </div>
+            </section>
+
+            <!-- The Story / Narrative Journey -->
+            <section class="max-w-4xl mx-auto mb-12 lg:mb-14">
+                <div class="text-center mb-12">
+                    <span class="text-xs font-mono font-bold text-accent uppercase tracking-widest">My Journey</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-ink mt-1">
+                        How I Got Here: The Story Behind the Data
+                    </h2>
+                </div>
+
+                <div class="space-y-6 text-ink-soft text-sm sm:text-base leading-relaxed">
+                    
+                    <div class="theme-card p-6 sm:p-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-8 h-8 rounded-[10px] bg-accent/15 text-accent font-mono font-bold flex items-center justify-center text-xs border border-accent/30">01</span>
+                            <h3 class="font-heading text-lg font-bold text-ink">Starting in the Trenches of Conversion Optimization</h3>
+                        </div>
+                        <p class="text-ink-soft text-sm sm:text-base leading-relaxed">
+                            I started out obsessed with why visitors actually pull out their credit card after clicking an ad. Most agencies split PPC bidding, SEO, and web design into separate silos. Paying for clicks when the landing page is slow or the copy misses the buyer's question just burns budget.
+                        </p>
+                    </div>
+
+                    <div class="theme-card p-6 sm:p-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-8 h-8 rounded-[10px] bg-accent/15 text-accent font-mono font-bold flex items-center justify-center text-xs border border-accent/30">02</span>
+                            <h3 class="font-heading text-lg font-bold text-ink">The Frustration with Agency Bloat</h3>
+                        </div>
+                        <p class="text-ink-soft text-sm sm:text-base leading-relaxed">
+                            Inside traditional agencies, senior strategists pitch the account on day one, then hand the actual ad spend to a junior managing 25 other clients by day three. Reporting turns into cherry-picked PDFs, and founders are left guessing where the budget went.
+                        </p>
+                    </div>
+
+                    <div class="theme-card p-6 sm:p-8">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-8 h-8 rounded-[10px] bg-accent/15 text-accent font-mono font-bold flex items-center justify-center text-xs border border-accent/30">03</span>
+                            <h3 class="font-heading text-lg font-bold text-ink">The Full-Stack Growth Consultant Model</h3>
+                        </div>
+                        <p class="text-ink-soft text-sm sm:text-base leading-relaxed">
+                            So I kept my practice <strong class="text-ink">1-on-1</strong>. I build the Google Ads Smart Bidding structures, design the WordPress and Elementor landing pages, wire up server-side Google Tag Manager tracking, and read the GA4 funnel drop-offs myself. One person owns the result from click to checkout.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- My Core Philosophy & Non-Negotiable Rules -->
+            <section class="mb-12 lg:mb-14">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-xs font-mono font-bold text-accent uppercase tracking-widest">Core Values</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-ink mt-1">
+                        My 4 Non-Negotiable Working Principles
+                    </h2>
+                    <p class="text-xs sm:text-sm text-muted mt-2">
+                        How I approach every client engagement, campaign dollar, and search keyword.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <div class="theme-card p-8 flex items-start gap-5">
+                        <div class="w-12 h-12 rounded-[18px] bg-accent/10 text-accent flex items-center justify-center shrink-0 border border-accent/20">
+                            <i data-lucide="trending-up" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-ink mb-2">1. Revenue &amp; ROAS Over Vanity Metrics</h3>
+                            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+                                Clicks, impressions, and vanity pageviews don’t pay your payroll. I align every campaign strictly with commercial return: lowering your Customer Acquisition Cost (CAC) and maximizing your Return on Ad Spend (ROAS).
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="theme-card p-8 flex items-start gap-5">
+                        <div class="w-12 h-12 rounded-[18px] bg-blue-50 dark:bg-panel text-blue-400 flex items-center justify-center shrink-0 border border-line">
+                            <i data-lucide="user-check" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-ink mb-2">2. Direct Senior Specialist Execution</h3>
+                            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+                                You talk directly with me, never through an account manager playing telephone. Copy changes, bid adjustments, and tracking fixes happen in hours instead of waiting on a weekly agency ticket.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="theme-card p-8 flex items-start gap-5">
+                        <div class="w-12 h-12 rounded-[18px] bg-accent/10 dark:bg-panel text-accent flex items-center justify-center shrink-0 border border-line">
+                            <i data-lucide="eye" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-ink mb-2">3. 100% Attribution &amp; Data Transparency</h3>
+                            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+                                You own every asset, every pixel, and every ad account. I set up real-time Looker Studio dashboards and clean GA4 conversion tracking so you see exactly what each dirham or dollar delivers.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="theme-card p-8 flex items-start gap-5">
+                        <div class="w-12 h-12 rounded-[18px] bg-purple-50 dark:bg-panel text-purple-400 flex items-center justify-center shrink-0 border border-line">
+                            <i data-lucide="flask-conical" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-lg font-bold text-ink mb-2">4. Continuous Testing &amp; Fast Iteration</h3>
+                            <p class="text-xs sm:text-sm text-muted leading-relaxed">
+                                Ad costs shift every week. I test new hooks, landing page headlines, and bidding targets continuously so your campaigns adapt faster than competitors stuck on static playbooks.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Real Client Testimonials (Bonnie, Shereen, Robert) -->
+            <section class="mb-12 lg:mb-14">
+                <div class="text-center max-w-2xl mx-auto mb-12">
+                    <span class="text-xs font-mono font-bold text-accent uppercase tracking-widest">Client Feedback</span>
+                    <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-ink mt-1">
+                        What Founders &amp; Growth Leaders Say
+                    </h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    
+                    <!-- Bonnie Fahy -->
+                    <div class="theme-card p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-amber-400 mb-4">
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            </div>
+                            <p class="text-xs sm:text-sm text-ink-soft leading-relaxed mb-6 italic">
+                                "Ali is seriously the BEST! He's been the most amazing project manager ever! He totally kept us on track with this super tough project that needed like, all the details! And get this, he's not just about managing, he's a total boss with video editing, graphic design, AND copywriting! Like, talk about a multi-talented genius! His dedication to every task is just out of this world."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-line">
+                            <img src="bonnie-fahy.jpg" width="44" height="44" alt="Bonnie Fahy" class="w-11 h-11 rounded-full object-cover border border-line">
+                            <div>
+                                <span class="block font-heading font-bold text-xs text-ink">Bonnie Fahy</span>
+                                <span class="block text-[11px] text-accent font-medium">Scaling &amp; Video Marketing Coach</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Shereen Thor -->
+                    <div class="theme-card p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-amber-400 mb-4">
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            </div>
+                            <p class="text-xs sm:text-sm text-ink-soft leading-relaxed mb-6 italic">
+                                "Ali quickly understood the project needs and delivered everything on time. He was responsive, easy to work with, and showed great attention to detail. Highly recommended!"
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-line">
+                            <img src="shereen-thor.jpg" width="44" height="44" alt="Shereen Thor" class="w-11 h-11 rounded-full object-cover border border-line">
+                            <div>
+                                <span class="block font-heading font-bold text-xs text-ink">Shereen Thor</span>
+                                <span class="block text-[11px] text-accent font-medium">TEDx Speaker &amp; Author</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Robert Mack -->
+                    <div class="theme-card p-6 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-1 text-amber-400 mb-4">
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                                <i data-lucide="star" class="w-4 h-4 fill-amber-400"></i>
+                            </div>
+                            <p class="text-xs sm:text-sm text-ink-soft leading-relaxed mb-6 italic">
+                                "Ali did a great job managing my website and improving its SEO. He was easy to work with, communicated clearly, and delivered solid results throughout the project."
+                            </p>
+                        </div>
+                        <div class="flex items-center gap-3 pt-4 border-t border-line">
+                            <img src="robert-mack.jpg" width="44" height="44" alt="Robert Mack" class="w-11 h-11 rounded-full object-cover border border-line">
+                            <div>
+                                <span class="block font-heading font-bold text-xs text-ink">Robert Mack</span>
+                                <span class="block text-[11px] text-accent font-medium">Executive Coach &amp; Speaker</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Direct Strategy Consultation Embed (Booking Section) -->
+            <section class="theme-card p-8 sm:p-12 text-center bg-surface border border-line shadow-lift">
+                <span class="inline-block text-xs font-mono font-semibold text-accent uppercase tracking-[0.16em] mb-4 border border-accent/20">
+                    <i data-lucide="calendar" class="w-3.5 h-3.5"></i> [ LET'S TALK GROWTH ]
+                </span>
+                <h2 class="font-heading text-3xl sm:text-4xl font-extrabold text-ink mb-4">
+                    Ready to Scale Your Search &amp; Paid Performance?
+                </h2>
+                <p class="text-sm sm:text-base text-muted max-w-xl mx-auto mb-8">
+                    Pick a 30-minute slot on my calendar. We'll look at your current numbers together and find where you're losing conversions or wasting spend.
+                </p>
+
+                <!-- Embedded Calendar Container -->
+                <div class="max-w-4xl mx-auto rounded-[18px] overflow-hidden border border-line shadow-lg bg-white">
+                    <iframe 
+                        src="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0IpEXYEEZLNorVOxHyXZW2_WNnJ4MJsakR1PzkQQVP6dbb7kMFJswXWk9dMt6b5VMbMcCUCGvR?gv=true" 
+                        style="border: 0" 
+                        width="100%" 
+                        height="600" 
+                        frameborder="0">
+                    </iframe>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-line bg-paper py-12 px-6">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-6 text-xs text-muted">
+            <div class="flex items-center gap-3">
+                <img src="ali-shahbaz.jpg" alt="Mirza Ali Shahbaz" width="32" height="32" class="w-8 h-8 rounded-[10px] object-cover">
+                <div>
+                    <span class="font-bold text-ink">Mirza Ali Shahbaz</span>
+                    <span class="block text-[11px]">&copy; 2026 Official Portfolio &bull; All Rights Reserved</span>
+                </div>
+            </div>
+            <div class="flex items-center gap-6">
+                <a href="about.html" class="hover:text-slate-900 dark:hover:text-ink transition font-semibold text-accent">About</a>
+                <a href="blogs.html" class="hover:text-slate-900 dark:hover:text-ink transition">Blogs</a>
+                <a href="index.html#services" class="hover:text-slate-900 dark:hover:text-ink transition">Services</a>
+                <a href="index.html#industries" class="hover:text-slate-900 dark:hover:text-ink transition">Industries</a>
+                <a href="index.html#pricing" class="hover:text-slate-900 dark:hover:text-ink transition">Pricing</a>
+                <a href="mailto:hello@alishahbaz.com" class="hover:text-slate-900 dark:hover:text-ink transition">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Theme Engine -->
+    <script>
+        
+        lucide.createIcons();
+    
+                // =====================================================================
+        // Industries Mega Menu & Hover + Click Logic
+        // =====================================================================
+        let isIndustriesMenuOpen = false;
+        let industriesHoverTimer = null;
+
+        function openIndustriesMegaMenu() {
+            clearTimeout(industriesHoverTimer);
+            const menu = document.getElementById('industries-mega-menu');
+            const chevron = document.getElementById('industries-chevron');
+            const btn = document.getElementById('industries-nav-btn');
+            const indicator = document.getElementById('industries-indicator');
+            if (!menu || isIndustriesMenuOpen) return;
+
+            isIndustriesMenuOpen = true;
+            menu.classList.remove('hidden', 'pointer-events-none');
+            const backdrop = document.getElementById('industries-backdrop');
+            if (backdrop) {
+                backdrop.classList.remove('hidden');
+                requestAnimationFrame(() => backdrop.classList.remove('opacity-0'));
+            }
+            requestAnimationFrame(() => {
+                menu.classList.remove('opacity-0', '-translate-y-2');
+                menu.classList.add('opacity-100', 'translate-y-0');
+            });
+            if (chevron) chevron.classList.add('rotate-180', 'text-accent');
+            if (btn) btn.classList.add('text-ink');
+            if (indicator) {
+                indicator.classList.remove('w-0');
+                indicator.classList.add('w-full');
+            }
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+        }
+
+        function scheduleCloseIndustriesMegaMenu() {
+            clearTimeout(industriesHoverTimer);
+            industriesHoverTimer = setTimeout(() => {
+                closeIndustriesMegaMenu();
+            }, 180);
+        }
+
+        function toggleIndustriesMegaMenu(e) {
+            if (e) {
+                e.preventDefault();
+                e.stopPropagation();
+            }
+            if (isIndustriesMenuOpen) {
+                closeIndustriesMegaMenu();
+            } else {
+                openIndustriesMegaMenu();
+            }
+        }
+
+        function closeIndustriesMegaMenu() {
+            clearTimeout(industriesHoverTimer);
+            const menu = document.getElementById('industries-mega-menu');
+            const chevron = document.getElementById('industries-chevron');
+            const btn = document.getElementById('industries-nav-btn');
+            const indicator = document.getElementById('industries-indicator');
+            if (!menu) return;
+
+            isIndustriesMenuOpen = false;
+            menu.classList.remove('opacity-100', 'translate-y-0');
+            menu.classList.add('opacity-0', '-translate-y-2', 'pointer-events-none');
+            setTimeout(() => {
+                if (!isIndustriesMenuOpen) {
+                    menu.classList.add('hidden');
+                    const backdrop = document.getElementById('industries-backdrop');
+                    if (backdrop) {
+                        backdrop.classList.add('opacity-0');
+                        setTimeout(() => backdrop.classList.add('hidden'), 200);
+                    }
+                }
+            }, 200);
+            if (chevron) chevron.classList.remove('rotate-180', 'text-accent');
+            if (btn) btn.classList.remove('text-ink');
+            if (indicator) {
+                indicator.classList.remove('w-full');
+                indicator.classList.add('w-0');
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const wrapper = document.getElementById('industries-nav-wrapper');
+            const menu = document.getElementById('industries-mega-menu');
+            if (wrapper) {
+                wrapper.addEventListener('mouseenter', openIndustriesMegaMenu);
+                wrapper.addEventListener('mouseleave', scheduleCloseIndustriesMegaMenu);
+            }
+            if (menu) {
+                menu.addEventListener('mouseenter', () => clearTimeout(industriesHoverTimer));
+                menu.addEventListener('mouseleave', scheduleCloseIndustriesMegaMenu);
+            }
+        });
+
+        function switchIndustryTab(industryId) {
+            // Update left buttons
+            const buttons = document.querySelectorAll('.industry-cat-btn');
+            buttons.forEach(b => {
+                const cat = b.getAttribute('data-cat');
+                const chevron = b.querySelector('.cat-chevron');
+                if (cat === industryId) {
+                    b.className = 'industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat bg-panel-strong text-ink font-semibold border-l-2 border-accent shadow-sm';
+                    if (chevron) {
+                        chevron.classList.remove('opacity-0');
+                        chevron.classList.add('opacity-100');
+                    }
+                } else {
+                    b.className = 'industry-cat-btn w-full flex items-center justify-between gap-3 px-3.5 py-2.5 rounded-xl text-xs transition cursor-pointer group/cat text-ink-soft hover:text-ink hover:bg-panel border-l-2 border-transparent';
+                    if (chevron) {
+                        chevron.classList.add('opacity-0');
+                        chevron.classList.remove('opacity-100');
+                    }
+                }
+            });
+
+            // Switch right panels
+            const panels = document.querySelectorAll('.industry-panel');
+            panels.forEach(p => {
+                if (p.id === `panel-${industryId}`) {
+                    p.classList.remove('hidden');
+                    p.classList.add('grid');
+                } else {
+                    p.classList.add('hidden');
+                    p.classList.remove('grid');
+                }
+            });
+
+            lucide.createIcons();
+        }
+
+        // Close on Escape or outside click
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeIndustriesMegaMenu();
+        });
+        document.addEventListener('click', (e) => {
+            const wrapper = document.getElementById('industries-nav-wrapper');
+            const menu = document.getElementById('industries-mega-menu');
+            if (wrapper && !wrapper.contains(e.target) && menu && !menu.contains(e.target)) {
+                closeIndustriesMegaMenu();
+            }
+        });
+
+        // Mobile Accordion Toggle
+        function toggleMobileAccordion(id) {
+            const el = document.getElementById(id);
+            const icon = document.getElementById(`${id}-icon`);
+            if (!el) return;
+            const isClosed = el.classList.contains('hidden');
+            if (isClosed) {
+                el.classList.remove('hidden');
+                if (icon) icon.classList.add('rotate-180', 'text-accent');
+            } else {
+                el.classList.add('hidden');
+                if (icon) icon.classList.remove('rotate-180', 'text-accent');
+            }
+            lucide.createIcons();
+        }
+    
+    
+        /* Close dropdown on click */
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.dropdown-menu a').forEach(a => {
+                a.addEventListener('click', () => {
+                    const menu = a.closest('.dropdown-menu');
+                    if (menu) {
+                        menu.style.opacity = '0';
+                        menu.style.visibility = 'hidden';
+                        menu.style.pointerEvents = 'none';
+                        setTimeout(() => {
+                            menu.style.opacity = '';
+                            menu.style.visibility = '';
+                            menu.style.pointerEvents = '';
+                        }, 250);
+                    }
+                });
+            });
+        });
+        </script>
+
+    <script>
+        // =====================================================================
+        // Site-Wide Light (White Default) / Dark Mode Toggle
+        // =====================================================================
+        function syncThemeToggleUI() {
+            const isDark = document.documentElement.classList.contains('dark');
+            document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+            const meta = document.querySelector('meta[name="color-scheme"]');
+            if (meta) meta.setAttribute('content', isDark ? 'dark' : 'light');
+            const moon = document.getElementById('theme-icon-moon');
+            const sun = document.getElementById('theme-icon-sun');
+            const btn = document.getElementById('theme-toggle-btn');
+            if (moon && sun) {
+                moon.classList.toggle('hidden', isDark);
+                sun.classList.toggle('hidden', !isDark);
+            }
+            if (btn) {
+                btn.title = isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode';
+                btn.setAttribute('aria-label', isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode');
+            }
+        }
+
+        function toggleSiteTheme() {
+            const isDark = document.documentElement.classList.toggle('dark');
+            try {
+                localStorage.setItem('site-theme', isDark ? 'dark' : 'light');
+            } catch (e) {}
+            syncThemeToggleUI();
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            syncThemeToggleUI();
+            if (typeof lucide !== 'undefined') lucide.createIcons();
+        });
+    </script>
+
+    <script>
+        // =====================================================================
+        // Sticky Header Scroll Animation (Curved Floating Glass Pill on Scroll)
+        // =====================================================================
+        (function() {
+            const header = document.getElementById('site-header');
+            if (!header) return;
+            const getScrollTop = () => window.scrollY || window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop || 0;
+            const onScroll = () => {
+                header.classList.toggle('is-scrolled', getScrollTop() > 16);
+            };
+            window.addEventListener('scroll', onScroll, { passive: true });
+            document.addEventListener('scroll', onScroll, { passive: true });
+            onScroll();
+        })();
+    </script>
+</body>
+</html>
