@@ -575,37 +575,16 @@
                 </div>
             </a>
 
-            <!-- Navigation Links (Desktop) -->
-            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-ink-soft" aria-label="Primary navigation">
-
-                <!-- 1. Services -->
+            <!-- Navigation Links (Desktop: Section Callouts + About) -->
+            <nav class="hidden lg:flex items-center gap-5 xl:gap-6 text-sm font-medium text-ink-soft" aria-label="Primary navigation">
+                <a href="#clients" class="nav-item-anim text-ink-soft font-medium">Clients</a>
                 <a href="#services" class="nav-item-anim text-ink-soft font-medium">Services</a>
-
-                <!-- 2. About -->
+                <a href="#websites" class="nav-item-anim text-ink-soft font-medium">Websites</a>
+                <a href="#ad-results" class="nav-item-anim text-ink-soft font-medium">Ad Results</a>
+                <a href="#testimonials" class="nav-item-anim text-ink-soft font-medium">Testimonials</a>
+                <a href="#process" class="nav-item-anim text-ink-soft font-medium">Process</a>
+                <a href="#faq" class="nav-item-anim text-ink-soft font-medium">FAQ</a>
                 <a href="about.html" class="nav-item-anim text-ink-soft font-medium">About</a>
-
-                <!-- 3. Resources (Hover Dropdown) -->
-                <div class="relative group py-2">
-                    <button type="button" class="nav-item-anim flex items-center gap-1.5 text-ink-soft font-medium focus:outline-none" aria-haspopup="true">
-                        <span>Resources</span>
-                        <i data-lucide="chevron-down" class="nav-chevron w-3.5 h-3.5 text-muted"></i>
-                    </button>
-                    <!-- Compact Dropdown Flyout Panel -->
-                    <div class="dropdown-menu absolute -left-6 top-full w-64 p-2 rounded-[18px] bg-surface border border-line-strong shadow-2xl z-50">
-                        <div class="space-y-1">
-                            <a href="blogs.html" class="flex items-center gap-3 p-2.5 rounded-[12px] hover:bg-slate-50 dark:hover:bg-panel transition group/item">
-                                <div class="w-8 h-8 rounded-[10px] bg-accent/10 dark:bg-accent/15 text-accent flex items-center justify-center shrink-0 border border-accent/25 dark:border-accent/30 transition">
-                                    <i data-lucide="book-open" class="w-4 h-4"></i>
-                                </div>
-                                <div class="min-w-0 flex-1">
-                                    <span class="block text-xs font-bold text-ink group-hover/item:text-accent transition">Blogs</span>
-                                    <span class="block text-[11px] text-muted truncate">SEO &amp; Google Ads field notes</span>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
             </nav>
 
             <!-- Header Actions: Theme Toggle + CTA -->
@@ -632,25 +611,16 @@
         </div>
 
         <!-- Mobile Dropdown Navigation -->
-        <div id="mobile-menu" class="hidden lg:hidden border-t border-line bg-paper/95 backdrop-blur-md px-6 py-4 space-y-2 text-sm font-medium max-h-[calc(100vh-5rem)] overflow-y-auto">
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-line bg-paper/95 backdrop-blur-md px-6 py-4 space-y-1.5 text-sm font-medium max-h-[calc(100vh-5rem)] overflow-y-auto">
+            <a href="#clients" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Clients</a>
             <a href="#services" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Services</a>
+            <a href="#websites" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Websites</a>
+            <a href="#ad-results" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Ad Results</a>
+            <a href="#testimonials" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Testimonials</a>
+            <a href="#process" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">How It Works</a>
+            <a href="#trust" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Tools &amp; Certifications</a>
+            <a href="#faq" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">FAQ</a>
             <a href="about.html" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">About</a>
-            <!-- Resources Accordion -->
-            <div class="border-y border-line/60 py-1.5">
-                <button type="button" onclick="toggleMobileAccordion('mobile-resources')" class="flex items-center justify-between w-full py-2 text-slate-700 dark:text-ink hover:text-accent font-semibold text-sm">
-                    <span class="flex items-center gap-2">
-                        <i data-lucide="folder-kanban" class="w-4 h-4 text-accent"></i>
-                        <span>Resources</span>
-                    </span>
-                    <i data-lucide="chevron-down" id="mobile-resources-icon" class="w-4 h-4 transition-transform text-muted"></i>
-                </button>
-                <div id="mobile-resources" class="hidden pl-4 pr-1 py-2 space-y-2 text-xs">
-                    <a href="blogs.html" onclick="toggleMobileMenu()" class="flex items-center gap-2 text-ink-soft hover:text-accent font-medium py-1">
-                        <i data-lucide="book-open" class="w-3.5 h-3.5 text-accent"></i>
-                        <span>Blogs (SEO &amp; Google Ads)</span>
-                    </a>
-                </div>
-            </div>
             <a href="#schedule" onclick="toggleMobileMenu()" class="btn-accent block text-center py-2.5 rounded-[12px] text-xs font-semibold mt-3">Book Strategy Call</a>
         </div>
     </header>
@@ -1016,8 +986,8 @@
                 <!-- Service 1: SEO -->
                 <div class="theme-card p-6 flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 border border-blue-100 dark:border-blue-900/50 flex items-center justify-center mb-6">
-                            <i data-lucide="search" class="w-6 h-6"></i>
+                        <div class="w-12 h-12 rounded-xl bg-white border border-slate-200/90 dark:border-white/15 flex items-center justify-center mb-6 shadow-sm p-2.5">
+                            <img src="assets/logos/google-search-console.svg" alt="Google Search Console" width="28" height="28" class="w-full h-full object-contain" />
                         </div>
                         <h3 class="font-heading text-xl font-bold text-slate-900 dark:text-white mb-3">Rank higher where buyers already search</h3>
                         <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
@@ -1025,19 +995,18 @@
                         </p>
                     </div>
                     <ul class="space-y-2 text-xs font-medium text-slate-700 dark:text-slate-300 pt-4 border-t border-slate-100 dark:border-white/10">
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-blue-600"></i> Technical Audits &amp; Core Web Vitals</li>
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-blue-600"></i> On-Page &amp; High-Intent Keyword Strategy</li>
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-blue-600"></i> Google Map Pack &amp; Local SEO</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Technical Audits &amp; Core Web Vitals</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> On-Page &amp; High-Intent Keyword Strategy</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Google Map Pack &amp; Local SEO</li>
                     </ul>
                 </div>
 
                 <!-- Service 2: Google Ads -->
                 <div class="theme-card p-6 flex flex-col justify-between border-line hover:border-accent/40">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-accent/10 text-accent border border-accent/20 flex items-center justify-center mb-6">
-                            <i data-lucide="target" class="w-6 h-6"></i>
+                        <div class="w-12 h-12 rounded-xl bg-white border border-slate-200/90 dark:border-white/15 flex items-center justify-center mb-6 shadow-sm p-2.5">
+                            <img src="assets/logos/google-ads.svg" alt="Google Ads" width="28" height="28" class="w-full h-full object-contain" />
                         </div>
-                        <div class="inline-block px-2 py-0.5 rounded bg-accent/10 text-accent text-[10px] font-mono font-bold uppercase tracking-wider mb-2">Core Specialty</div>
                         <h3 class="font-heading text-xl font-bold text-slate-900 dark:text-white mb-3">Turn Google Ads spend into qualified enquiries</h3>
                         <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
                             Capture ready-to-buy searchers and cut wasted clicks across Search, Shopping, and Performance Max campaigns before scaling spend.
@@ -1053,8 +1022,8 @@
                 <!-- Service 3: Web Design -->
                 <div class="theme-card p-6 flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-indigo-50 dark:bg-panel text-indigo-400 border border-line flex items-center justify-center mb-6">
-                            <i data-lucide="layout" class="w-6 h-6"></i>
+                        <div class="w-12 h-12 rounded-xl bg-white border border-slate-200/90 dark:border-white/15 flex items-center justify-center mb-6 shadow-sm p-2.5">
+                            <img src="assets/logos/wordpress.svg" alt="WordPress Web Design" width="28" height="28" class="w-full h-full object-contain" />
                         </div>
                         <h3 class="font-heading text-xl font-bold text-slate-900 dark:text-white mb-3">Convert more ad clicks into leads and sales</h3>
                         <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
@@ -1062,8 +1031,8 @@
                         </p>
                     </div>
                     <ul class="space-y-2 text-xs font-medium text-slate-700 dark:text-slate-300 pt-4 border-t border-slate-100 dark:border-white/10">
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> WordPress &amp; Elementor Custom Sites</li>
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> High-Converting Landing Page Design</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> WordPress &amp; Elementor Builds</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Dedicated Ad Landing Pages</li>
                         <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Fast Page Speed &amp; Mobile UX</li>
                     </ul>
                 </div>
@@ -1071,34 +1040,34 @@
                 <!-- Service 4: Social Media Ads -->
                 <div class="theme-card p-6 flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-purple-50 dark:bg-purple-950/40 text-purple-600 dark:text-purple-400 border border-purple-100 dark:border-purple-900/50 flex items-center justify-center mb-6">
-                            <i data-lucide="share-2" class="w-6 h-6"></i>
+                        <div class="w-12 h-12 rounded-xl bg-white border border-slate-200/90 dark:border-white/15 flex items-center justify-center mb-6 shadow-sm p-2.5">
+                            <img src="assets/logos/meta-ads.svg" alt="Meta Ads" width="28" height="28" class="w-full h-full object-contain" />
                         </div>
                         <h3 class="font-heading text-xl font-bold text-slate-900 dark:text-white mb-3">Reach and retarget buyers on social</h3>
                         <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
-                            Bring back site visitors and generate leads across Meta (Facebook &amp; Instagram) and LinkedIn with clear offers and disciplined creative testing.
+                            Bring back site visitors and generate leads across Meta (Facebook &amp; Instagram) and LinkedIn with clear offers and steady creative testing.
                         </p>
                     </div>
                     <ul class="space-y-2 text-xs font-medium text-slate-700 dark:text-slate-300 pt-4 border-t border-slate-100 dark:border-white/10">
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-purple-600"></i> Meta Lead &amp; Purchase Funnels</li>
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-purple-600"></i> Retargeting &amp; Custom Audiences</li>
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-purple-600"></i> Creative Testing &amp; Copy Iteration</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Meta Lead &amp; Purchase Funnels</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Retargeting &amp; Custom Audiences</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Creative Testing &amp; Copy Iteration</li>
                     </ul>
                 </div>
 
                 <!-- Service 5: Copywriting -->
                 <div class="theme-card p-6 flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-accent/10 dark:bg-emerald-950/40 text-accent border border-emerald-100 dark:border-emerald-900/50 flex items-center justify-center mb-6">
-                            <i data-lucide="feather" class="w-6 h-6"></i>
+                        <div class="w-12 h-12 rounded-xl bg-white border border-slate-200/90 dark:border-white/15 flex items-center justify-center mb-6 shadow-sm p-2.5">
+                            <img src="assets/logos/google-docs.svg" alt="Conversion Copywriting" width="28" height="28" class="w-full h-full object-contain" />
                         </div>
                         <h3 class="font-heading text-xl font-bold text-slate-900 dark:text-white mb-3">Clarify your offer so more visitors enquire</h3>
                         <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
-                            Ad copy, landing page headlines, and offers written in plain language that match buyer intent and lift conversion rates.
+                            Ad copy and landing page headlines written in plain English so visitors know what you do and why to get in touch.
                         </p>
                     </div>
                     <ul class="space-y-2 text-xs font-medium text-slate-700 dark:text-slate-300 pt-4 border-t border-slate-100 dark:border-white/10">
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> High-CTR Ad Copy &amp; Headlines</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Ad Copy &amp; Search Headlines</li>
                         <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Landing Page Value Propositions</li>
                         <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> A/B Message Testing &amp; Optimisation</li>
                     </ul>
@@ -1107,18 +1076,18 @@
                 <!-- Service 6: Tracking & Analytics -->
                 <div class="theme-card p-6 flex flex-col justify-between">
                     <div>
-                        <div class="w-12 h-12 rounded-xl bg-cyan-50 dark:bg-cyan-950/40 text-cyan-700 dark:text-cyan-400 border border-cyan-100 dark:border-cyan-900/50 flex items-center justify-center mb-6">
-                            <i data-lucide="activity" class="w-6 h-6"></i>
+                        <div class="w-12 h-12 rounded-xl bg-white border border-slate-200/90 dark:border-white/15 flex items-center justify-center mb-6 shadow-sm p-2.5">
+                            <img src="assets/logos/google-analytics.svg" alt="Google Analytics 4" width="28" height="28" class="w-full h-full object-contain" />
                         </div>
                         <h3 class="font-heading text-xl font-bold text-slate-900 dark:text-white mb-3">See exactly which campaigns pay back</h3>
                         <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
-                            Clean Google Tag Manager (GTM), GA4 events, Enhanced Conversions, and Looker Studio dashboards tied to real enquiries.
+                            Clean Google Tag Manager, GA4 events, and Looker Studio dashboards so every pound or dirham of ad spend ties back to real enquiries.
                         </p>
                     </div>
                     <ul class="space-y-2 text-xs font-medium text-slate-700 dark:text-slate-300 pt-4 border-t border-slate-100 dark:border-white/10">
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-cyan-700"></i> Google Tag Manager (GTM) Setup</li>
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-cyan-700"></i> GA4 Custom Funnel &amp; Event Tracking</li>
-                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-cyan-700"></i> Enhanced Conversions &amp; Attribution</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Google Tag Manager (GTM) Setup</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> GA4 Custom Funnel &amp; Event Tracking</li>
+                        <li class="flex items-center gap-2"><i data-lucide="check" class="w-3.5 h-3.5 text-accent"></i> Enhanced Conversions &amp; Attribution</li>
                     </ul>
                 </div>
 
@@ -1942,7 +1911,7 @@
                         <span class="font-heading font-bold text-slate-900 dark:text-white text-base">Mirza Ali Shahbaz</span>
                     </div>
                     <p class="text-slate-500 dark:text-slate-400 text-xs leading-relaxed max-w-sm mb-4">
-                        Senior Performance Marketer, Google Ads Specialist, and Conversion Web Designer helping businesses build scalable, predictable revenue engines.
+                        Google Ads, technical SEO, and conversion-focused websites built for businesses in the UAE and abroad.
                     </p>
                     <div class="flex items-center gap-4 text-slate-600 dark:text-slate-400">
                         <a href="mailto:hello@alishahbaz.com" class="hover:text-blue-600 dark:hover:text-indigo-400 flex items-center gap-1.5 transition">
@@ -1957,14 +1926,15 @@
                 <div class="md:col-span-3">
                     <h5 class="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px] mb-3">Navigation</h5>
                     <ul class="space-y-2 text-xs">
+                        <li><a href="#clients" class="hover:text-slate-900 dark:hover:text-white transition">Clients</a></li>
                         <li><a href="#services" class="hover:text-slate-900 dark:hover:text-white transition">Services</a></li>
                         <li><a href="#websites" class="hover:text-slate-900 dark:hover:text-white transition">Selected Websites</a></li>
                         <li><a href="#ad-results" class="hover:text-slate-900 dark:hover:text-white transition">Advertising Results</a></li>
+                        <li><a href="#testimonials" class="hover:text-slate-900 dark:hover:text-white transition">Testimonials</a></li>
                         <li><a href="#process" class="hover:text-slate-900 dark:hover:text-white transition">How It Works</a></li>
                         <li><a href="#trust" class="hover:text-slate-900 dark:hover:text-white transition">Tools &amp; Certifications</a></li>
                         <li><a href="#faq" class="hover:text-slate-900 dark:hover:text-white transition">FAQ</a></li>
                         <li><a href="about.html" class="hover:text-slate-900 dark:hover:text-white transition font-medium">About</a></li>
-                        <li><a href="blogs.html" class="hover:text-slate-900 dark:hover:text-white transition font-medium">Resources (Blogs)</a></li>
                     </ul>
                 </div>
 

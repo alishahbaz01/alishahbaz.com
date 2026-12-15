@@ -342,51 +342,16 @@ transition: background-color 0.25s ease, color 0.25s ease;
                 </div>
             </a>
 
-            <!-- Final 5-Item Menu Navigation -->
-            <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-ink-soft">
-                
-                <!-- 1. About (Active Page) -->
-                <a href="about.html" class="text-accent font-bold transition flex items-center gap-1.5">
-                    <span>About</span>
-                </a>
-
-                                <!-- 2. Resources (Hover Dropdown) -->
-                <div class="relative group py-2">
-                    <button type="button" class="nav-item-anim flex items-center gap-1.5 text-ink-soft font-medium focus:outline-none" aria-haspopup="true">
-                        <span>Resources</span>
-                        <i data-lucide="chevron-down" class="nav-chevron w-3.5 h-3.5 text-muted"></i>
-                    </button>
-                    <!-- Compact Dropdown Flyout Panel -->
-                    <div class="dropdown-menu absolute -left-6 top-full w-64 p-2 rounded-[18px] bg-surface border border-line-strong shadow-2xl z-50">
-                        <div class="space-y-1">
-                            <a href="blogs.html" class="flex items-center gap-3 p-2.5 rounded-[12px] hover:bg-slate-50 dark:hover:bg-panel transition group/item">
-                                <div class="w-8 h-8 rounded-[10px] bg-accent/10 dark:bg-accent/15 text-accent flex items-center justify-center shrink-0 border border-accent/25 dark:border-accent/30 transition">
-                                    <i data-lucide="book-open" class="w-4 h-4"></i>
-                                </div>
-                                <div class="min-w-0 flex-1">
-                                    <span class="block text-xs font-bold text-ink group-hover/item:text-accent transition">Blogs</span>
-                                    <span class="block text-[11px] text-muted truncate">SEO &amp; Google Ads field notes</span>
-                                </div>
-                            </a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- 3. Services -->
+            <!-- Navigation Links (Desktop: Section Callouts + About) -->
+            <nav class="hidden lg:flex items-center gap-5 xl:gap-6 text-sm font-medium text-ink-soft" aria-label="Primary navigation">
+                <a href="index.html#clients" class="nav-item-anim text-ink-soft font-medium">Clients</a>
                 <a href="index.html#services" class="nav-item-anim text-ink-soft font-medium">Services</a>
-
-                <!-- 4. Industries (Mega Menu) -->
-                <div class="relative py-2 group/ind" id="industries-nav-wrapper">
-                    <button type="button" id="industries-nav-btn" onclick="toggleIndustriesMegaMenu(event)" class="relative inline-flex items-center gap-1.5 text-sm font-medium transition-colors hover:text-ink focus:outline-none focus-visible:outline-2 focus-visible:outline-accent text-ink-soft">
-                        <span>Industries</span>
-                        <i data-lucide="chevron-down" id="industries-chevron" class="w-3.5 h-3.5 transition-transform duration-200"></i>
-                        <span id="industries-indicator" class="absolute -bottom-1.5 left-0 h-[2px] bg-accent transition-all duration-300 w-0"></span>
-                    </button>
-                </div>
-
-                <!-- 5. Pricing -->
-                <a href="index.html#pricing" class="nav-item-anim text-ink-soft font-medium">Pricing</a>
-
+                <a href="index.html#websites" class="nav-item-anim text-ink-soft font-medium">Websites</a>
+                <a href="index.html#ad-results" class="nav-item-anim text-ink-soft font-medium">Ad Results</a>
+                <a href="index.html#testimonials" class="nav-item-anim text-ink-soft font-medium">Testimonials</a>
+                <a href="index.html#process" class="nav-item-anim text-ink-soft font-medium">Process</a>
+                <a href="index.html#faq" class="nav-item-anim text-ink-soft font-medium">FAQ</a>
+                <a href="about.html" class="text-accent font-bold transition">About</a>
             </nav>
 
             <!-- Header Actions: Theme Toggle + CTA -->
@@ -1572,72 +1537,18 @@ transition: background-color 0.25s ease, color 0.25s ease;
         </div>
     </div>
 
-        <!-- Mobile Dropdown Navigation (Interactive Accordions & High Responsiveness) -->
-        <div id="mobile-menu" class="hidden lg:hidden border-t border-line bg-paper/95 backdrop-blur-md px-6 py-4 space-y-2 text-sm font-medium max-h-[calc(100vh-5rem)] overflow-y-auto">
-            <a href="about.html" class="nav-item-anim text-ink-soft font-medium is-active text-ink font-semibold">About</a>
-            <!-- Resources Accordion -->
-            <div class="border-y border-line/60 py-1.5">
-                <button type="button" onclick="toggleMobileAccordion('mobile-resources')" class="flex items-center justify-between w-full py-2 text-slate-700 dark:text-ink hover:text-accent font-semibold text-sm">
-                    <span class="flex items-center gap-2">
-                        <i data-lucide="folder-kanban" class="w-4 h-4 text-accent"></i>
-                        <span>Resources</span>
-                    </span>
-                    <i data-lucide="chevron-down" id="mobile-resources-icon" class="w-4 h-4 transition-transform text-muted"></i>
-                </button>
-                <div id="mobile-resources" class="hidden pl-4 pr-1 py-2 space-y-2 text-xs">
-                    <a href="blogs.html" onclick="toggleMobileMenu()" class="flex items-center gap-2 text-ink-soft hover:text-accent font-medium py-1">
-                        <i data-lucide="book-open" class="w-3.5 h-3.5 text-accent"></i>
-                        <span>Blogs (SEO &amp; Google Ads)</span>
-                    </a>
-                </div>
-            </div>
-            <!-- Industries Accordion -->
-            <div class="border-y border-line/60 py-1.5">
-                <button type="button" onclick="toggleMobileAccordion('mobile-industries')" class="flex items-center justify-between w-full py-2 text-slate-700 dark:text-ink hover:text-accent font-semibold text-sm">
-                    <span class="flex items-center gap-2">
-                        <i data-lucide="layers" class="w-4 h-4 text-accent"></i>
-                        <span>Industries</span>
-                    </span>
-                    <i data-lucide="chevron-down" id="mobile-industries-icon" class="w-4 h-4 transition-transform text-muted"></i>
-                </button>
-                <div id="mobile-industries" class="hidden py-2 grid grid-cols-2 gap-1.5 text-xs">
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Healthcare</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Logistics</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Real Estate</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Finance &amp; Fintech</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Education</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Ecommerce</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Legal</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">B2B &amp; Tech</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Home Services</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Lifestyle</span>
-                    </a>
-                    <a href="index.html#industries" onclick="toggleMobileMenu()" class="p-2 rounded-lg bg-surface border border-line text-ink-soft hover:text-accent hover:border-accent/40 truncate text-[11px] font-medium flex items-center gap-1.5">
-                        <span class="truncate">Government &amp; Nonprofit</span>
-                    </a>
-                </div>
-            </div>
-            <a href="index.html#pricing" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Pricing</a>
-            <a href="index.html#schedule" onclick="toggleMobileMenu()" class="btn-accent block text-center py-2.5 rounded-[12px] text-xs font-semibold mt-3">Book 30-Min Strategy Call</a>
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-line bg-paper/95 backdrop-blur-md px-6 py-4 space-y-1.5 text-sm font-medium max-h-[calc(100vh-5rem)] overflow-y-auto">
+            <a href="index.html#clients" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Clients</a>
+            <a href="index.html#services" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Services</a>
+            <a href="index.html#websites" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Websites</a>
+            <a href="index.html#ad-results" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Ad Results</a>
+            <a href="index.html#testimonials" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Testimonials</a>
+            <a href="index.html#process" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">How It Works</a>
+            <a href="index.html#trust" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Tools &amp; Certifications</a>
+            <a href="index.html#faq" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">FAQ</a>
+            <a href="about.html" class="block py-2 text-accent font-bold">About</a>
+            <a href="index.html#schedule" onclick="toggleMobileMenu()" class="btn-accent block text-center py-2.5 rounded-[12px] text-xs font-semibold mt-3">Book Strategy Call</a>
         </div>
     </header>
 
@@ -1970,12 +1881,12 @@ transition: background-color 0.25s ease, color 0.25s ease;
                     <span class="block text-[11px]">&copy; 2026 Official Portfolio &bull; All Rights Reserved</span>
                 </div>
             </div>
-            <div class="flex items-center gap-6">
-                <a href="about.html" class="hover:text-slate-900 dark:hover:text-ink transition font-semibold text-accent">About</a>
-                <a href="blogs.html" class="hover:text-slate-900 dark:hover:text-ink transition">Blogs</a>
+            <div class="flex flex-wrap items-center gap-5">
                 <a href="index.html#services" class="hover:text-slate-900 dark:hover:text-ink transition">Services</a>
-                <a href="index.html#industries" class="hover:text-slate-900 dark:hover:text-ink transition">Industries</a>
-                <a href="index.html#pricing" class="hover:text-slate-900 dark:hover:text-ink transition">Pricing</a>
+                <a href="index.html#websites" class="hover:text-slate-900 dark:hover:text-ink transition">Websites</a>
+                <a href="index.html#ad-results" class="hover:text-slate-900 dark:hover:text-ink transition">Ad Results</a>
+                <a href="index.html#faq" class="hover:text-slate-900 dark:hover:text-ink transition">FAQ</a>
+                <a href="about.html" class="hover:text-slate-900 dark:hover:text-ink transition font-semibold text-accent">About</a>
                 <a href="mailto:hello@alishahbaz.com" class="hover:text-slate-900 dark:hover:text-ink transition">Contact</a>
             </div>
         </div>
