@@ -531,16 +531,10 @@
                 <!-- 1. Services -->
                 <a href="#services" class="nav-item-anim text-ink-soft font-medium">Services</a>
 
-                <!-- 2. Results -->
-                <a href="#results" class="nav-item-anim text-ink-soft font-medium">Results</a>
-
-                <!-- 3. Pricing -->
-                <a href="#pricing" class="nav-item-anim text-ink-soft font-medium">Pricing</a>
-
-                <!-- 4. About -->
+                <!-- 2. About -->
                 <a href="about.html" class="nav-item-anim text-ink-soft font-medium">About</a>
 
-                <!-- 5. Resources (Hover Dropdown) -->
+                <!-- 3. Resources (Hover Dropdown) -->
                 <div class="relative group py-2">
                     <button type="button" class="nav-item-anim flex items-center gap-1.5 text-ink-soft font-medium focus:outline-none" aria-haspopup="true">
                         <span>Resources</span>
@@ -590,8 +584,6 @@
         <!-- Mobile Dropdown Navigation -->
         <div id="mobile-menu" class="hidden lg:hidden border-t border-line bg-paper/95 backdrop-blur-md px-6 py-4 space-y-2 text-sm font-medium max-h-[calc(100vh-5rem)] overflow-y-auto">
             <a href="#services" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Services</a>
-            <a href="#results" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Results</a>
-            <a href="#pricing" onclick="toggleMobileMenu()" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">Pricing</a>
             <a href="about.html" class="block py-2 text-slate-700 dark:text-ink hover:text-accent transition font-semibold">About</a>
             <!-- Resources Accordion -->
             <div class="border-y border-line/60 py-1.5">
@@ -640,9 +632,9 @@
                                         <span>Book Strategy Call</span>
                                         <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                     </a>
-                                    <a href="#results" class="hero-focus-ring btn-secondary w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-[12px] text-sm font-semibold transition">
-                                        <i data-lucide="bar-chart-3" class="w-4 h-4 text-ink-soft"></i>
-                                        <span>See Case Studies</span>
+                                    <a href="#services" class="hero-focus-ring btn-secondary w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-[12px] text-sm font-semibold transition">
+                                        <i data-lucide="layers" class="w-4 h-4 text-ink-soft"></i>
+                                        <span>Explore Services</span>
                                     </a>
                                 </div>
                                 <p class="mt-5 text-xs font-medium text-muted">
@@ -729,9 +721,9 @@
                                         <span>Request SEO Audit</span>
                                         <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                     </a>
-                                    <a href="#results" class="hero-focus-ring btn-secondary w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-[12px] text-sm font-semibold transition">
-                                        <i data-lucide="search" class="w-4 h-4 text-ink-soft"></i>
-                                        <span>See Case Studies</span>
+                                    <a href="#process" class="hero-focus-ring btn-secondary w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-[12px] text-sm font-semibold transition">
+                                        <i data-lucide="list-checks" class="w-4 h-4 text-ink-soft"></i>
+                                        <span>How It Works</span>
                                     </a>
                                 </div>
                             </div>
@@ -804,9 +796,9 @@
                                         <span>Scale Your Ad Account</span>
                                         <i data-lucide="arrow-right" class="w-4 h-4"></i>
                                     </a>
-                                    <a href="#results" class="hero-focus-ring btn-secondary w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-[12px] text-sm font-semibold transition">
-                                        <i data-lucide="bar-chart-3" class="w-4 h-4 text-ink-soft"></i>
-                                        <span>View ROAS Proof</span>
+                                    <a href="#services" class="hero-focus-ring btn-secondary w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-[12px] text-sm font-semibold transition">
+                                        <i data-lucide="layers" class="w-4 h-4 text-ink-soft"></i>
+                                        <span>Explore Services</span>
                                     </a>
                                 </div>
                             </div>
@@ -1084,107 +1076,6 @@
         </div>
     </section>
 
-    <!-- Case Studies / Results Section -->
-    <section id="results" class="py-12 lg:py-14 scroll-mt-20 relative">
-        <div class="max-w-7xl mx-auto px-6">
-
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 lg:mb-10 gap-4">
-                <div>
-                    <span class="text-xs font-mono font-bold text-accent uppercase tracking-widest">Real Results</span>
-                    <h2 class="font-heading text-2xl sm:text-4xl font-bold tracking-tight mt-2 text-slate-900 dark:text-white">Client Case Studies</h2>
-                    <p class="text-slate-600 dark:text-slate-400 mt-3 text-base">Recent client outcomes across e-commerce, B2B, and local search.</p>
-                </div>
-                <a href="#schedule" class="btn-secondary shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-[12px] text-xs font-semibold">
-                    <span>Discuss Your Project</span>
-                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-            </div>
-
-            <!-- Case Studies Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-
-                <!-- Case 1: E-Com -->
-                <!-- TODO: replace with named client + verified figures -->
-                <div class="theme-card overflow-hidden flex flex-col justify-between">
-                    <div class="p-8 pb-4">
-                        <div class="flex items-center justify-between text-xs text-slate-400 mb-3">
-                            <span class="px-2.5 py-1 rounded-md bg-blue-50 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300 font-semibold">E-Commerce Brand</span>
-                            <span>Google Shopping &amp; PMax</span>
-                        </div>
-                        <p class="text-xs font-medium text-muted mb-2">Client: <span class="text-ink font-semibold">[Client name]</span></p>
-                        <h3 class="font-heading text-xl font-bold text-slate-900 dark:text-white mb-2">Scaled from $45k to $180k/mo</h3>
-                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
-                            Cleaned up product feed titles in Google Merchant Center, segmented high-margin SKUs, and established target ROAS automated bidding.
-                        </p>
-                    </div>
-                    <div class="p-6 bg-slate-50 dark:bg-panel border-t border-slate-100 dark:border-white/10 grid grid-cols-2 gap-4">
-                        <div>
-                            <span class="block text-2xl font-heading font-extrabold text-accent">4.8x</span>
-                            <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Sustained ROAS</span>
-                        </div>
-                        <div>
-                            <span class="block text-2xl font-heading font-extrabold text-blue-600 dark:text-indigo-400">+300%</span>
-                            <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Revenue Growth</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case 2: B2B Lead Gen -->
-                <!-- TODO: replace with named client + verified figures -->
-                <div class="theme-card overflow-hidden flex flex-col justify-between">
-                    <div class="p-8 pb-4">
-                        <div class="flex items-center justify-between text-xs text-slate-400 mb-3">
-                            <span class="px-2.5 py-1 rounded-md bg-indigo-50 dark:bg-indigo-900/40 text-indigo-700 dark:text-indigo-300 font-semibold">B2B SaaS</span>
-                            <span>Google Search + GTM</span>
-                        </div>
-                        <p class="text-xs font-medium text-muted mb-2">Client: <span class="text-ink font-semibold">[Client name]</span></p>
-                        <h3 class="font-heading text-xl font-bold text-slate-900 dark:text-white mb-2">+312% Qualified Demos</h3>
-                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
-                            Cut broad-match search waste, built dedicated demo landing pages, and wired up Enhanced Conversions.
-                        </p>
-                    </div>
-                    <div class="p-6 bg-slate-50 dark:bg-panel border-t border-slate-100 dark:border-white/10 grid grid-cols-2 gap-4">
-                        <div>
-                            <span class="block text-2xl font-heading font-extrabold text-accent">-42%</span>
-                            <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Cost Per Lead (CPA)</span>
-                        </div>
-                        <div>
-                            <span class="block text-2xl font-mono font-extrabold text-accent">3.8x</span>
-                            <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Sales Pipeline</span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Case 3: Local Services -->
-                <!-- TODO: replace with named client + verified figures -->
-                <div class="theme-card overflow-hidden flex flex-col justify-between">
-                    <div class="p-8 pb-4">
-                        <div class="flex items-center justify-between text-xs text-slate-400 mb-3">
-                            <span class="px-2.5 py-1 rounded-md bg-accent/10 dark:bg-emerald-900/40 text-accent-bright font-semibold">Local Services</span>
-                            <span>Local SEO &amp; Call Ads</span>
-                        </div>
-                        <p class="text-xs font-medium text-muted mb-2">Client: <span class="text-ink font-semibold">[Client name]</span></p>
-                        <h3 class="font-heading text-xl font-bold text-slate-900 dark:text-white mb-2">#1 Map Pack &amp; +185% Enquiries</h3>
-                        <p class="text-slate-600 dark:text-slate-400 text-sm leading-relaxed mb-6">
-                            Optimised Google Business Profile, established local citation consistency, and launched radius-targeted mobile call ads.
-                        </p>
-                    </div>
-                    <div class="p-6 bg-slate-50 dark:bg-panel border-t border-slate-100 dark:border-white/10 grid grid-cols-2 gap-4">
-                        <div>
-                            <span class="block text-2xl font-heading font-extrabold text-accent">Top 3</span>
-                            <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Map Pack Rankings</span>
-                        </div>
-                        <div>
-                            <span class="block text-2xl font-heading font-extrabold text-blue-600 dark:text-indigo-400">+185%</span>
-                            <span class="text-xs text-slate-500 dark:text-slate-400 font-medium">Inbound Calls</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
     <!-- Client Testimonials Section -->
     <section id="testimonials" class="py-12 lg:py-14 scroll-mt-20 relative bg-white dark:bg-paper">
         <div class="max-w-7xl mx-auto px-6">
@@ -1360,244 +1251,6 @@
                 </div>
             </div>
 
-        </div>
-    </section>
-
-    <!-- Why Work With Me (The Ali Shahbaz Difference) -->
-    <section id="why-me" class="py-12 lg:py-14 scroll-mt-20 bg-slate-50 dark:bg-surface">
-        <div class="max-w-7xl mx-auto px-6">
-            
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 lg:mb-10 gap-5">
-                <div class="max-w-2xl">
-                    <span class="text-xs font-bold text-accent uppercase tracking-widest">Why Choose Me</span>
-                    <h2 class="font-heading text-2xl sm:text-4xl font-bold tracking-tight mt-2 text-ink">Direct Senior Execution vs. Agency Bloat</h2>
-                    <p class="text-muted mt-3 text-base">What changes when you work directly with the specialist running your accounts.</p>
-                </div>
-                <a href="#schedule" class="btn-accent shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-[12px] text-xs font-semibold">
-                    <span>Work 1-on-1</span>
-                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                
-                <!-- The Traditional Agency Problem -->
-                <div class="p-8 rounded-[18px] bg-panel border border-rose-200 dark:border-rose-950/60 shadow-sm">
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="w-8 h-8 rounded-[8px] bg-rose-100 dark:bg-rose-950/60 text-rose-600 dark:text-rose-400 flex items-center justify-center font-bold text-sm">✕</div>
-                        <h3 class="font-heading text-lg font-bold text-rose-950 dark:text-rose-200">Traditional Agencies</h3>
-                    </div>
-                    <ul class="space-y-4 text-sm text-slate-600 dark:text-slate-400">
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="x" class="w-4 h-4 text-rose-500 dark:text-rose-400 shrink-0 mt-0.5"></i>
-                            <span>Account passed to junior hires with minimal experience.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="x" class="w-4 h-4 text-rose-500 dark:text-rose-400 shrink-0 mt-0.5"></i>
-                            <span>Focus on vanity clicks and impressions instead of actual revenue.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="x" class="w-4 h-4 text-rose-500 dark:text-rose-400 shrink-0 mt-0.5"></i>
-                            <span>Separate teams for ads and web pages with zero alignment.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="x" class="w-4 h-4 text-rose-500 dark:text-rose-400 shrink-0 mt-0.5"></i>
-                            <span>Opaque reporting and locked-in 6-month retainers.</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- The Mirza Ali Shahbaz Model -->
-                <div class="p-8 rounded-[18px] bg-panel border-2 border-accent/60 relative">
-                    <div class="absolute -top-3 right-6 px-3 py-1 bg-accent text-paper text-[10px] font-mono font-bold rounded-[6px] uppercase tracking-wider">
-                        My Approach
-                    </div>
-                    <div class="flex items-center gap-3 mb-6">
-                        <div class="w-8 h-8 rounded-[8px] bg-accent/15 text-accent flex items-center justify-center font-bold text-sm">✓</div>
-                        <h3 class="font-heading text-lg font-bold text-slate-900 dark:text-white">Working 1-on-1 With Mirza Ali Shahbaz</h3>
-                    </div>
-                    <ul class="space-y-4 text-sm text-slate-700 dark:text-slate-300">
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                            <span><strong>Direct Senior Strategy:</strong> Every campaign is personally built, monitored, and scaled by me.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                            <span><strong>Bottom-Line Focus:</strong> Optimization strictly keyed to Qualified Leads, CAC, and ROAS.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                            <span><strong>Unified Funnel:</strong> Custom high-converting landing pages built to match campaign intent.</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                            <span><strong>Total Transparency:</strong> Live Looker Studio reporting and direct communication.</span>
-                        </li>
-                    </ul>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Pricing & Engagement Models Section -->
-    <section id="pricing" class="py-12 lg:py-14 scroll-mt-20 relative bg-paper">
-        <div class="max-w-7xl mx-auto px-6">
-            
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-8 lg:mb-10 gap-5">
-                <div class="max-w-2xl">
-                    <span class="block text-xs font-semibold text-accent uppercase tracking-[0.16em] mb-2">Clear &amp; Predictable</span>
-                    <h2 class="font-heading text-2xl sm:text-4xl font-bold tracking-tight text-ink">
-                        Engagement Models &amp; Pricing
-                    </h2>
-                    <p class="text-muted mt-3 text-base">
-                        Work directly with me on a clear, month-to-month scope with zero agency markups or lock-in contracts.
-                    </p>
-                </div>
-                <a href="#schedule" class="btn-accent shrink-0 inline-flex items-center gap-2 px-5 py-2.5 rounded-[12px] text-xs font-semibold">
-                    <span>Book Discovery Call</span>
-                    <i data-lucide="arrow-right" class="w-4 h-4"></i>
-                </a>
-            </div>
-
-            <!-- Pricing 3-Tier Grid -->
-            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-
-                <!-- Tier 1: Forensic Diagnostic Audit -->
-                <div class="theme-card p-6 flex flex-col justify-between">
-                    <div>
-                        <span class="text-xs font-mono text-muted uppercase tracking-wider block mb-2">Deep Diagnostic</span>
-                        <h3 class="font-heading text-2xl font-bold text-ink mb-2">Forensic Growth Audit</h3>
-                        <p class="text-xs text-muted mb-6">
-                            For brands experiencing declining ROAS, wasted search spend, or recent Google algorithm volatility.
-                        </p>
-                        
-                        <div class="flex items-baseline gap-1 mb-6 pb-6 border-b border-line">
-                            <span class="text-xs font-mono font-bold text-muted uppercase">One-Time Project</span>
-                        </div>
-
-                        <ul class="space-y-3.5 text-xs text-ink-soft mb-8">
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Complete Google Ads & Meta search terms audit</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Negative keyword leak identification (stopping ad waste)</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Google Search Console indexing & core web vitals check</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Landing page conversion rate optimization (CRO) teardown</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>60-min recorded Loom walkthrough + written roadmap</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <a href="#schedule" class="btn-secondary w-full py-3.5 rounded-[12px] text-xs font-semibold text-center block">
-                        Book Diagnostic Audit
-                    </a>
-                </div>
-
-                <!-- Tier 2: Monthly Growth Retainer (Featured Tier) -->
-                <div class="theme-card p-6 flex flex-col justify-between border-2 border-accent relative bg-panel">
-                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 bg-accent text-paper text-[10px] font-mono font-bold rounded-[6px] uppercase tracking-wider shadow-md">
-                        Most Requested Partnership
-                    </div>
-
-                    <div>
-                        <span class="text-xs font-mono text-accent uppercase tracking-wider block mb-2">Full-Stack Retainer</span>
-                        <h3 class="font-heading text-2xl font-bold text-ink mb-2">Monthly Growth Partner</h3>
-                        <p class="text-xs text-muted mb-6">
-                            End-to-end management of your Google Ads, Meta Ads, Technical SEO, and continuous conversion optimization.
-                        </p>
-
-                        <div class="flex items-baseline gap-1 mb-6 pb-6 border-b border-line">
-                            <span class="text-xs font-mono font-bold text-accent uppercase">Monthly Retainer &bull; 30-Day Notice</span>
-                        </div>
-
-                        <ul class="space-y-3.5 text-xs text-ink-soft mb-8">
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check-circle" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span><strong>Hands-on management</strong> of Google & Meta campaigns</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check-circle" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Target ROAS / Target CPA bid automation scaling</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check-circle" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Weekly ad copy & creative iteration tests</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check-circle" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Continuous landing page CRO & Elementor page tweaks</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check-circle" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Real-time Looker Studio live dashboard reporting</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check-circle" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Direct Slack / WhatsApp channel with Mirza Ali Shahbaz</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <a href="#schedule" class="btn-accent w-full py-3.5 rounded-[12px] text-xs font-semibold transition text-center block">
-                        Apply For Retainer Partnership
-                    </a>
-                </div>
-
-                <!-- Tier 3: Full-Funnel Sprint -->
-                <div class="theme-card p-6 flex flex-col justify-between">
-                    <div>
-                        <span class="text-xs font-mono text-muted uppercase tracking-wider block mb-2">4-Week Intensive</span>
-                        <h3 class="font-heading text-2xl font-bold text-ink mb-2">Acquisition Sprint</h3>
-                        <p class="text-xs text-muted mb-6">
-                            For brands launching a new offer, rebranding, or revamping an underperforming ad channel from scratch.
-                        </p>
-
-                        <div class="flex items-baseline gap-1 mb-6 pb-6 border-b border-line">
-                            <span class="text-xs font-mono font-bold text-muted uppercase">Fixed 4-Week Scope</span>
-                        </div>
-
-                        <ul class="space-y-3.5 text-xs text-ink-soft mb-8">
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>1x Custom high-converting landing page built in Elementor</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>GTM server-side event & conversion tracking setup</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>Complete ad account restructure & campaign buildout</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>High-CTR copywriting for headlines and value propositions</span>
-                            </li>
-                            <li class="flex items-start gap-2.5">
-                                <i data-lucide="check" class="w-4 h-4 text-accent shrink-0 mt-0.5"></i>
-                                <span>30 days of active post-launch optimization & handoff training</span>
-                            </li>
-                        </ul>
-                    </div>
-
-                    <a href="#schedule" class="btn-secondary w-full py-3.5 rounded-[12px] text-xs font-semibold text-center block">
-                        Schedule Sprint Discovery
-                    </a>
-                </div>
-
-            </div>
         </div>
     </section>
 
@@ -1962,9 +1615,7 @@
                     <h5 class="font-bold text-slate-900 dark:text-white uppercase tracking-wider text-[11px] mb-3">Navigation</h5>
                     <ul class="space-y-2 text-xs">
                         <li><a href="#services" class="hover:text-slate-900 dark:hover:text-white transition">Services</a></li>
-                        <li><a href="#results" class="hover:text-slate-900 dark:hover:text-white transition">Results</a></li>
                         <li><a href="#process" class="hover:text-slate-900 dark:hover:text-white transition">How It Works</a></li>
-                        <li><a href="#pricing" class="hover:text-slate-900 dark:hover:text-white transition">Pricing</a></li>
                         <li><a href="#trust" class="hover:text-slate-900 dark:hover:text-white transition">Tools &amp; Certifications</a></li>
                         <li><a href="#faq" class="hover:text-slate-900 dark:hover:text-white transition">FAQ</a></li>
                         <li><a href="about.html" class="hover:text-slate-900 dark:hover:text-white transition font-medium">About</a></li>
