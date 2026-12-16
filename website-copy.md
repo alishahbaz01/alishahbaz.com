@@ -35,7 +35,7 @@
 
 ### Section: #hero-showcase
 **[H1]** Digital Marketing Consultant & Web Strategist
-I help businesses grow through effective digital marketing and well-built websites. From SEO and paid advertising to web development and digital strategy, I bring everything together to help brands reach the right audience, generate leads, and increase revenue. My approach is practical and focused on measurable results, with every decision backed by research, experience, and performance data.
+I work directly with founders and business owners who are tired of spending on marketing that brings little to no results. From SEO and paid advertising to web development and digital strategy, I help businesses identify what isn't working, find better opportunities, and build a clear path to growth. My approach combines practical experience, research, and performance data to turn marketing investments into measurable business results.
 - **CTA:** Book a free call (`#schedule`)
 - **CTA:** See my results (`#ad-results`)
 12 brands · 8 Google and HubSpot certifications · You work with me directly
